@@ -6,7 +6,7 @@ Quarto is an academic, scientific, and technical publishing system built on [Pan
 
 In addition to the core capabilities of Pandoc, Quarto includes:
 
-1.  Support for embedding output from Python, Julia, and R via integration with [Jupyter](https://jupyter.org/) and [knitr](https://yihui.org/knitr/) .
+1.  Support for embedding output from Julia, Python, and R via integration with [Jupyter](https://jupyter.org/) and [knitr](https://yihui.org/knitr/) .
 2.  A project system for rendering groups of documents at once.
 3.  Flexible ways to specify rendering options, including project-wide options and per-format options.
 4.  Cross references for figures, tables, equations, sections, listings, proofs, and more.
@@ -39,11 +39,15 @@ $ ./configure-macos.sh
 
 ## Getting Started
 
-See the following articles to learn more about how to use Quarto:
+See [[Basic Usage]] to learn the core mechanics of rendering markdown from the command line as well as how to specify different document formats.
 
--   [[Basic Usage]] covers the core mechanics of rendering markdown from the command line as well as how to specify different document formats.
+[[Document Formats]] explains how to specify multiple output formats and their options using YAML metadata.
 
--   [[Document Formats]] explains how to specify output formats and their options using YAML metadata.
+If you are using Quarto with Julia or Python, read the [[Using with Jupyter]] article to learn how to render Jupyter Notebooks with Quarto.
+
+If you are using Quarto with R, read the [[Using with knitr]] article to learn how to render Rmd documents. Note that while Quarto uses Rmd as it's native file format for R, it uses it's own system of output formats rather than traditional R Markdown formats.
+
+To learn about more advanced features of Quarto, see:
 
 -   [[Cross References]] describes how to create numbered references to figures, tables, equations, sections, listings, etc.
 
@@ -52,7 +56,3 @@ See the following articles to learn more about how to use Quarto:
 -   [[PDFs and LaTeX]] explains how to install and use [TinyTeX](https://yihui.org/tinytex/) (a TeX distribution based on [TexLive](https://tug.org/texlive/)).
 
 -   [[Quarto Projects]] describes how to share YAML metadata options across documents.
-
--   [[Using with Jupyter]] covers rendering Jupyter Notebooks with Quarto.
-
--   [[Using with knitr]] covers rendering Rmd documents with Quarto.

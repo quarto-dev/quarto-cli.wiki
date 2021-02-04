@@ -97,7 +97,7 @@ Note that the `toc` and `toc-depth` options are shared across all formats, and t
 If you render this document without a `--to` argument, it will be rendered as `html` since that is the first format listed in the file. To render as another format just provide an explicit `--to` argument:
 
 ``` bash
-$ quarto render document.md # will render as html
+$ quarto render document.md # will render to html
 $ quarto render document.md --to pdf
 $ quarto render document.md --to docx
 ```
@@ -110,6 +110,6 @@ Note that you can share format options across a set of documents using [[Quarto 
 
 If you are a Julia or Python user, read the [[Using with Jupyter]] article to learn how to render Jupyter Notebooks with Quarto.
 
-If you an R user, read the [[Using with knitr]] article to learn how to render Rmd documents.
+If you an R user, read the [[Using with knitr]] article to learn how to render Rmd documents with Quarto.
 
 To learn about advanced features of Quarto see the articles on [[Cross References]], [[Figure and Table Layout]], & [[PDFs and LaTeX]].

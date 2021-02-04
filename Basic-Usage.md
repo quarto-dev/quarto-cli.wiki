@@ -44,7 +44,7 @@ If you do this then the following command is equivalent to the previous example 
 $ quarto render document.ipynb
 ```
 
-YAML metadata may include any of the defined Pandoc [metadata variables](https://pandoc.org/MANUAL.html#variables) or [command-line defaults](https://pandoc.org/MANUAL.html#default-files). For example, here we take advantage of quite a few more options for PDF generation:
+Options may include any of the defined Pandoc metadata [variables](https://pandoc.org/MANUAL.html#variables) or [defaults](https://pandoc.org/MANUAL.html#default-files). For example, here we take advantage of quite a few more options for PDF generation:
 
 ``` yaml
 ---
@@ -64,41 +64,45 @@ highlight-style: pygments
 ---
 ```
 
-Note that the above example includes a simple `format: pdf` value to set the default format. It's also possible to provide multiple formats along with YAML options set on a per-format basis. See the [[Document Formats]] article for additional details.
+### Multiple Formats
 
-### Render from R or Python 
+The above example includes a simple `format: pdf` value to set the default format. It's also possible to provide multiple formats along with YAML options set on a per-format basis. For example, this document defines HTML, PDF, and Word output:
 
-The above examples demonstrate rendering documents using a the `quarto` command line interface. You can also render from directly within R or Python via the `quarto` package available for each of these environments.
-
-#### R Package
-
-To install the quarto [R package](https://github.com/quarto-dev/quarto-r):
-
-``` r
-remotes::install_github("quarto-dev/quarto-r")
+``` yaml
+---
+title: "My Document"
+author: "Jane Doe"
+toc: true
+toc-depth: 2
+format:
+  html:
+    fontsize: 14
+    margin-left: 100px
+    margin-right: 100px
+    html-math-method: katex
+  pdf:
+    documentclass: report
+    margin-left: 30mm
+    margin-right: 30mm
+  docx:
+    number-sections: true
+    reference-docx: mytemplate.docx
+---
 ```
 
-To render a document from within R:
+Note that the `toc` and `toc-depth` options are shared across all formats, and the options listed below `html`, `pdf`, and `docx` are only applied to their respective formats.
 
-``` r
-library(quarto)
-quarto_render("document.Rmd")
-```
-
-#### Python Package
-
-To install the quarto [Python package](https://pypi.org/project/quarto/):
+If you render this document without a `--to` argument, it will be rendered as `html` since that is the first format listed in the file. To render as another format just provide an explicit `--to` argument:
 
 ``` bash
-$ pip install quarto
+$ quarto render document.md # will render as html
+$ quarto render document.md --to pdf
+$ quarto render document.md --to docx
 ```
 
-To render a document from within Python:
+You can learn about the available options for each format in the Pandoc documentation on metadata [variables](https://pandoc.org/MANUAL.html#variables) and [defaults](https://pandoc.org/MANUAL.html#default-files).
 
-``` python
-import quarto
-quarto.render("document.ipynb")
-```
+Note that you can share format options across a set of documents using [[Quarto Projects]].
 
 ### Next Steps
 
@@ -106,4 +110,4 @@ If you are using Quarto with Julia or Python, read the [[Using with Jupyter]] ar
 
 If you are using Quarto with R, read the [[Using with knitr]] article to learn how to render Rmd documents.
 
-To learn about advanced features of Quarto see the articles on [[Quarto Projects]], [[Cross References]], [[Figure and Table Layout]], & [[PDFs and LaTeX]].
+To learn about advanced features of Quarto see the articles on [[Cross References]], [[Figure and Table Layout]], & [[PDFs and LaTeX]].

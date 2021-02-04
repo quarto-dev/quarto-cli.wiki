@@ -41,18 +41,21 @@ $ ./configure-macos.sh
 
 See [[Basic Usage]] to learn the core mechanics of rendering markdown from the command line as well as how to specify different document formats.
 
-[[Document Formats]] explains how to specify multiple output formats and their options using YAML metadata.
+The article on [[Document Formats]] explains how to specify multiple output formats and their options using YAML metadata.
 
 If you are using Quarto with Julia or Python, read the [[Using with Jupyter]] article to learn how to render Jupyter Notebooks with Quarto.
 
 If you are using Quarto with R, read the [[Using with knitr]] article to learn how to render Rmd documents. Note that while Quarto uses Rmd as it's native file format for R, it uses it's own system of output formats rather than traditional R Markdown formats.
 
-To learn about more advanced features of Quarto, see:
+Advanced features of Quarto are covered in these articles:
 
+-   [[Quarto Projects]] describes how to share YAML metadata options across documents.
+
+```{=html}
+<!-- -->
+```
 -   [[Cross References]] describes how to create numbered references to figures, tables, equations, sections, listings, etc.
 
 -   [[Figure and Table Layout]] outlines Quarto's layout primitives (e.g. for creating figure panels, side-by-side tables, etc.).
 
 -   [[PDFs and LaTeX]] explains how to install and use [TinyTeX](https://yihui.org/tinytex/) (a TeX distribution based on [TexLive](https://tug.org/texlive/)).
-
--   [[Quarto Projects]] describes how to share YAML metadata options across documents.

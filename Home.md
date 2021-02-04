@@ -51,7 +51,7 @@ See the following articles to learn more about how to use Quarto:
 
 -   [[PDFs and LaTeX]] explains how to install and use [TinyTeX](https://yihui.org/tinytex/) (a TeX distribution based on [TexLive](https://tug.org/texlive/)).
 
--   [[Quarto Projects]] describes how to share YAML metadata across multiple documents, and render a group of documents with a single command.
+-   [[Quarto Projects]] describes how to share YAML metadata options across documents.
 
 -   [[Using with Jupyter]] covers rendering Jupyter Notebooks with Quarto.
 

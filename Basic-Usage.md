@@ -1,5 +1,7 @@
 <!-- -*- mode: gfm -*- -->
 
+### Rendering Documents
+
 You can use the `quarto render` command to render HTML, PDF, Word and many other output formats from plain markdown, Rmd documents, or Jupyter notebooks:
 
 ``` bash

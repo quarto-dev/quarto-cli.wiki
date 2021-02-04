@@ -1,5 +1,7 @@
 <!-- -*- mode: gfm -*- -->
 
+Note that while Quarto uses Rmd as it's native file format for R, it uses it's own system of output formats rather than traditional R Markdown formats.
+
 #### R Package
 
 To install the quarto [R package](https://github.com/quarto-dev/quarto-r):

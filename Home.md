@@ -41,9 +41,9 @@ $ ./configure-macos.sh
 
 See [[Basic Usage]] to learn the core mechanics of rendering markdown from the command line as well as how to specify different document formats.
 
-If you are using Quarto with Julia or Python, read the [[Using with Jupyter]] article to learn how to render Jupyter Notebooks with Quarto.
+If you are a Julia or Python user, read the [[Using with Jupyter]] article to learn how to render Jupyter Notebooks with Quarto.
 
-If you are using Quarto with R, read the [[Using with knitr]] article to learn how to render Rmd documents. Note that while Quarto uses Rmd as it's native file format for R, it uses it's own system of output formats rather than traditional R Markdown formats.
+If you an R user, read the [[Using with knitr]] article to learn how to render Rmd documents.
 
 Advanced features of Quarto are covered in these articles:
 

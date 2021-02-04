@@ -112,4 +112,4 @@ If you are a Julia or Python user, read the [[Using with Jupyter]] article to le
 
 If you an R user, read the [[Using with knitr]] article to learn how to render Rmd documents with Quarto.
 
-To learn about advanced features of Quarto see the articles on [[Cross References]], [[Figure and Table Layout]], & [[PDFs and LaTeX]].
+To learn about advanced features of Quarto see the articles on [[Cross References]], [[Figures and Layout]], & [[PDFs and LaTeX]].

@@ -102,8 +102,8 @@ quarto.render("document.ipynb")
 
 ### Next Steps
 
-The article on [[Document Formats]] explains how to specify multiple output formats and their options using YAML metadata.
-
 If you are using Quarto with Julia or Python, read the [[Using with Jupyter]] article to learn how to render Jupyter Notebooks with Quarto.
 
 If you are using Quarto with R, read the [[Using with knitr]] article to learn how to render Rmd documents.
+
+To learn about advanced features of Quarto see the articles on [[Quarto Projects]], [[Cross References]], [[Figure and Table Layout]], & [[PDFs and LaTeX]].

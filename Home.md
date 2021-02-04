@@ -47,9 +47,9 @@ See the following articles to learn more about how to use Quarto:
 
 -   [[Cross References]] describes how to create numbered references to figures, tables, equations, sections, listings, etc.
 
--   [[Figure & Table Layout]] outlines Quarto's layout primitives (e.g. for creating figure panels, side-by-side tables, etc.).
+-   [[Figure and Table Layout]] outlines Quarto's layout primitives (e.g. for creating figure panels, side-by-side tables, etc.).
 
--   [[PDFs & LaTeX]] explains how to install and use [TinyTeX](https://yihui.org/tinytex/) (a TeX distribution based on [TexLive](https://tug.org/texlive/)).
+-   [[PDFs and LaTeX]] explains how to install and use [TinyTeX](https://yihui.org/tinytex/) (a TeX distribution based on [TexLive](https://tug.org/texlive/)).
 
 -   [[Quarto Projects]] describes how to share YAML metadata across multiple documents, and render a group of documents with a single command.
 

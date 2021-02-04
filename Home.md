@@ -51,9 +51,6 @@ Advanced features of Quarto are covered in these articles:
 
 -   [[Quarto Projects]] describes how to share YAML metadata options across documents.
 
-```{=html}
-<!-- -->
-```
 -   [[Cross References]] describes how to create numbered references to figures, tables, equations, sections, listings, etc.
 
 -   [[Figure and Table Layout]] outlines Quarto's layout primitives (e.g. for creating figure panels, side-by-side tables, etc.).

@@ -1,3 +1,5 @@
+<!-- -*- mode: gfm -*- -->
+
 Quarto is an academic, scientific, and technical publishing system built on [Pandoc](https://pandoc.org).
 
 In addition to the core capabilities of Pandoc, Quarto includes:

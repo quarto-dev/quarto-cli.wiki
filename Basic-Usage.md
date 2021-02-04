@@ -1,6 +1,6 @@
 <!-- -*- mode: gfm -*- -->
 
-You can use the `quarto render` command to render HTML, PDF, Word and many other formats from .md, .Rmd, or .ipynb documents:
+You can use the `quarto render` command to render HTML, PDF, Word and many other output formats from plain markdown, Rmd documents, or Jupyter notebooks:
 
 ``` bash
 $ quarto render document.md
@@ -61,8 +61,6 @@ geometry:
   - heightrounded
 links-as-notes: true
 highlight-style: pygments
-pdf-engine: latexmk
-pdf-engine-opt: -outdir=out
 ---
 ```
 

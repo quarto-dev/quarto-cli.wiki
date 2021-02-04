@@ -15,16 +15,6 @@ In addition to the core capabilities of Pandoc, Quarto includes:
 
 Quarto is currently in alpha development, so not generally recommended for everyday use! Documentation on using Quarto will be available soon.
 
-Basic-Usage.md
-Document-Formats.md
-Cross-References.md
-Figure-&-Table-Layout.md
-PDFs-&-LaTeX.md
-Quarto-Projects.md
-Using-with-Jupyter.md
-Using-with-knitr.md
-
-
 ## Installation
 
 You can install an alpha-build of the Quarto CLI (command-line interface) from here:

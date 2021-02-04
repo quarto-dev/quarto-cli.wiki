@@ -1,41 +1,111 @@
 <!-- -*- mode: gfm -*- -->
 
-You can use the `quarto render` command to render plain markdown, R Markdown, or a Jupyter notebook:
+You can use the `quarto render` command to render HTML, PDF, Word and many other formats from .md, .Rmd, or .ipynb documents:
 
 ``` bash
-$ quarto render plain.md
-$ quarto render rmarkdown.Rmd
-$ quarto render jupyter.ipynb
+$ quarto render document.md
+$ quarto render document.Rmd
+$ quarto render document.ipynb
 $ quarto render jupyter.md
 ```
 
-Note that the last variation renders a [Jupyter Markdown](https://jupytext.readthedocs.io/en/latest/formats.html#jupytext-markdown) document, which is pure markdown representation of a Jupyter notebook. A markdown file is denoted as Jupyter markdown via the inclusion of a `jupyter` entry in YAML front matter indicating the Jupyter kernel or Jupytext configuration for the document (e.g. `jupyter: python3`).
+Note that the last variation renders a [Jupyter markdown](https://jupytext.readthedocs.io/en/latest/formats.html#jupytext-markdown) document, which is pure markdown representation of a Jupyter notebook. See [[Using with Jupyter]] for additional details on Jupyter markdown.
 
-See `quarto render help` for additional documentation on using the `render` command.
+By default, Quarto renders to HTML, however any of Pandoc's over 40 [output formats](https://pandoc.org/) are supported. For example:
 
-### Formats
+``` bash
+$ quarto render document.Rmd --to pdf
+$ quarto render document.ipynb --to docx
+```
 
-Quarto uses Pandoc front-matter to define which format to render and what options to use for that format. For example, this document defines HTML and PDF output (where HTML is the default because it is listed first):
+Pandoc supports a wide variety of [command line options](https://pandoc.org/MANUAL.html#general-options) and all of these options are supported by `quarto render`. For example:
+
+``` bash
+$ quarto render document.ipynb --to pdf --toc --number-sections
+```
+
+### YAML Options
+
+Note that while it is possible to pass many options via the command line, it's often much more convenient to provide these options within the document itself as YAML front matter. For example:
 
 ``` yaml
 ---
 title: "My Document"
 author: "Jane Doe"
+format: pdf
 toc: true
-toc-depth: 2
-format:
-  html:
-    fontsize: 14
-    margin-left: 100px
-    margin-right: 100px
-    html-math-method: katex
-  pdf:
-    documentclass: report
-    margin-left: 30mm
-    margin-right: 30mm
+number-sections: true
 ---
 ```
 
-All pandoc formats (see `pandoc --list-output-formats`) are supported.
+If you do this then the following command is equivalent to the previous example (but no options are provided on the command line b/c they are already defined in YAML):
 
-The YAML metadata provided for each format may include any pandoc [metadata variables](https://pandoc.org/MANUAL.html#variables) or [command-line defaults](https://pandoc.org/MANUAL.html#default-files). All YAML metadata can be provided globally for all formats (as illustrated with `toc` and `toc-depth` above) or on a per-format basis.
+``` bash
+$ quarto render document.ipynb
+```
+
+YAML metadata may include any of the defined Pandoc [metadata variables](https://pandoc.org/MANUAL.html#variables) or [command-line defaults](https://pandoc.org/MANUAL.html#default-files). For example, here we take advantage of quite a few more options for PDF generation:
+
+``` yaml
+---
+title: "My Document"
+author: "Jane Doe"
+format: pdf
+toc: true
+number-sections: true
+shift-heading-level-by: 1
+documentclass: report
+geometry:
+  - top=30mm
+  - left=20mm
+  - heightrounded
+links-as-notes: true
+highlight-style: pygments
+pdf-engine: latexmk
+pdf-engine-opt: -outdir=out
+---
+```
+
+Note that the above example includes a simple `format: pdf` value to set the default format. It's also possible to provide multiple formats along with YAML options set on a per-format basis. See the [[Document Formats]] article for additional details.
+
+### Render from R or Python 
+
+The above examples demonstrate rendering documents using a the `quarto` command line interface. You can also render from directly within R or Python via the `quarto` package available for each of these environments.
+
+#### R Package
+
+To install the quarto [R package](https://github.com/quarto-dev/quarto-r):
+
+``` r
+remotes::install_github("quarto-dev/quarto-r")
+```
+
+To render a document from within R:
+
+``` r
+library(quarto)
+quarto_render("document.Rmd")
+```
+
+#### Python Package
+
+To install the quarto [Python package](https://pypi.org/project/quarto/):
+
+``` bash
+$ pip install quarto
+```
+
+To render a document from within Python:
+
+``` python
+import quarto
+quarto.render("document.ipynb")
+```
+
+### Next Steps
+
+The article on [[Document Formats]] explains how to specify multiple output formats and their options using YAML metadata.
+
+If you are using Quarto with Julia or Python, read the [[Using with Jupyter]] article to learn how to render Jupyter Notebooks with Quarto.
+
+If you are using Quarto with R, read the [[Using with knitr]] article to learn how to render Rmd documents.

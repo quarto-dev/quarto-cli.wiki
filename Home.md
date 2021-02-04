@@ -53,6 +53,6 @@ Advanced features of Quarto are covered in these articles:
 
 -   [[Cross References]] describes how to create numbered references to figures, tables, equations, sections, listings, etc.
 
--   [[Figure and Table Layout]] outlines Quarto's layout primitives (e.g. for creating figure panels, side-by-side tables, etc.).
+-   [[Figure and Table Layout]] documents Quarto's layout primitives for creating sophisticated figure panels, side-by-side tables, etc.
 
--   [[PDFs and LaTeX]] explains how to install and use [TinyTeX](https://yihui.org/tinytex/) (a TeX distribution based on [TexLive](https://tug.org/texlive/)).
+-   [[PDFs and LaTeX]] explains automatic TeX package installation as well as how to install and use [TinyTeX](https://yihui.org/tinytex/) (a TeX distribution based on [TexLive](https://tug.org/texlive/)).

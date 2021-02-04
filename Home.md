@@ -13,7 +13,7 @@ In addition to the core capabilities of Pandoc, Quarto includes:
 5.  Sophisticated layout for panels of figures, tables, and other content.
 6.  Automatic installation of required LaTeX packages when rendering PDF output.
 
-The overall design of Quarto is influenced heavily by [R Markdown](https://rmarkdown.rstudio.com/), however unlike R Markdown the architecture is language agnostic. In it's current iteration, Quarto can render plain markdown, Rmd documents, and Jupyter Notebooks.
+The overall design of Quarto is influenced heavily by [R Markdown](https://rmarkdown.rstudio.com/), however unlike R Markdown the architecture is language agnostic. In it's current iteration, Quarto can render plain markdown, Rmd documents, and Jupyter notebooks.
 
 Quarto is currently in alpha development, so not generally recommended for everyday use!
 
@@ -41,13 +41,13 @@ $ ./configure-macos.sh
 
 See [[Basic Usage]] to learn the core mechanics of rendering markdown from the command line as well as how to specify different document formats.
 
-If you are a Julia or Python user, read the [[Using with Jupyter]] article to learn how to render Jupyter Notebooks with Quarto.
+If you are a Julia or Python user, read the [[Using with Jupyter]] article to learn how to render Jupyter notebooks with Quarto.
 
 If you an R user, read the [[Using with knitr]] article to learn how to render Rmd documents.
 
 Advanced features of Quarto are covered in these articles:
 
--   [[Quarto Projects]] describes how to share YAML metadata options across documents and render all of the documents in directory with a single command.
+-   [[Quarto Projects]] covers how to share YAML metadata options across documents and render all of the documents in directory with a single command.
 
 -   [[Cross References]] describes how to create numbered references to figures, tables, equations, sections, listings, etc.
 

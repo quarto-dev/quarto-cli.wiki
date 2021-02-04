@@ -49,7 +49,7 @@ If you are using Quarto with R, read the [[Using with knitr]] article to learn h
 
 Advanced features of Quarto are covered in these articles:
 
--   [[Quarto Projects]] describes how to share YAML metadata options across documents.
+-   [[Quarto Projects]] describes how to share YAML metadata options across documents and render all of the documents in directory with a single command.
 
 -   [[Cross References]] describes how to create numbered references to figures, tables, equations, sections, listings, etc.
 

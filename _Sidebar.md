@@ -22,8 +22,7 @@
 
 - [[Jupyter with Python]]
 - [[Jupyter with Julia]]
-- [[Code Cell Options]]
-- [[Caching and Execution]]
+- [[Rendering Options]]
 
 
 

@@ -1,7 +1,3 @@
-## Front Matter
-
--   Document level options
-
 ## Output
 
 -   Hiding and showing content

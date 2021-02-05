@@ -21,7 +21,7 @@ Quarto is currently in alpha development, so not generally recommended for every
 
 You can install an alpha-build of the Quarto CLI (command-line interface) from here:
 
-<https://github.com/quarto-dev/quarto-cli/releases/tag/v0.1.35>
+<https://github.com/quarto-dev/quarto-cli/releases/latest>
 
 You can verify that Quarto has been installed correctly with:
 

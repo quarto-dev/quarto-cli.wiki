@@ -26,7 +26,7 @@
 
 -   Kernel lifetimes
 
-### Intermediates
+## Intermediates
 
 -   `keep-md`
 

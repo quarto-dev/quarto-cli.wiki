@@ -2,7 +2,7 @@
 
 ### Introduction
 
-- [Getting Started](https://github.com/quarto-dev/quarto-cli/wiki)
+- [[Home]]
 - [[Basic Usage]]
 - [[Quarto Projects]]
 

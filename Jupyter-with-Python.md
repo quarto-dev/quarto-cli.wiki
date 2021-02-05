@@ -32,3 +32,7 @@ Discuss considerations around choosing an authoring mode.
 -   Labeling figures / tables
 
 -   Subcaptions
+
+## Parameters
+
+-   Using papermill parameters

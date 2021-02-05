@@ -20,17 +20,11 @@
 ### Using with Jupyter
 
 - [[Getting Started: Python]]
-
 - [[Getting Started: Julia]]
-
 - [[Rendering Notebooks]]
-
 - [[Rendering Jupyter Markdown]]
-
 - [[Code Cell Options]]
-
 - [[Caching and Execution]]
-
 - [[Using with Jupytext]]
 
 

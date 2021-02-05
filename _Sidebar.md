@@ -7,11 +7,14 @@
 - [[Quarto Projects]]
 
 
-### Julia, Python, and R
+### Using with R
 
-- [[Using with knitr]]
-- [[Using with Jupyter]]
+- [[Rendering Rmds]]
 
+### Using with Jupyter
+
+- [[Rendering Notebooks]]
+- [[Rendering Markdown]]
 
 ### Additional Topics
 

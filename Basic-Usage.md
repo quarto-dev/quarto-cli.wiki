@@ -108,8 +108,8 @@ Note that you can share format options across a set of documents using [[Quarto 
 
 ## Next Steps
 
-If you are a Julia or Python user, read the [[Using with Jupyter]] article to learn how to render Jupyter Notebooks with Quarto.
+If you are a Python or Julia user, read the article on using rendering from [[Jupyter with Python]] or [[Jupyter with Julia]].
 
-If you an R user, read the [[Using with knitr]] article to learn how to render Rmd documents with Quarto.
+If you are an R user, read the [[Rendering Rmds]] article to learn how to render Rmd documents with Quarto.
 
 To learn about advanced features of Quarto see the articles on [[Cross References]], [[Figures and Layout]], & [[PDFs and LaTeX]].

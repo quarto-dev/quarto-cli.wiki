@@ -1,6 +1,6 @@
 <!-- -*- mode: gfm -*- -->
 
-### Rendering Documents
+## Rendering Documents
 
 You can use the `quarto render` command to render HTML, PDF, Word and many other output formats from plain markdown, Rmd documents, or Jupyter notebooks:
 
@@ -26,7 +26,7 @@ Pandoc supports a wide variety of [command line options](https://pandoc.org/MANU
 $ quarto render document.ipynb --to pdf --toc --number-sections
 ```
 
-### YAML Options
+## YAML Options
 
 Note that while it is possible to pass many options via the command line, it's often much more convenient to provide these options within the document itself as YAML front matter. For example:
 
@@ -66,7 +66,7 @@ highlight-style: pygments
 ---
 ```
 
-### Multiple Formats
+## Multiple Formats
 
 The above example includes a simple `format: pdf` value to set the default format. It's also possible to provide multiple formats along with YAML options set on a per-format basis. For example, this document defines HTML, PDF, and Word output:
 
@@ -106,7 +106,7 @@ You can learn about the available options for each format in the Pandoc document
 
 Note that you can share format options across a set of documents using [[Quarto Projects]].
 
-### Next Steps
+## Next Steps
 
 If you are a Julia or Python user, read the [[Using with Jupyter]] article to learn how to render Jupyter Notebooks with Quarto.
 

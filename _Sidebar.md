@@ -6,6 +6,12 @@
 - [[Basic Usage]]
 - [[Quarto Projects]]
 
+### Additional Topics
+
+- [[Figures and Layout]]
+- [[Cross References]]
+- [[PDFs and LaTeX]]
+- [[Quarto Extensions]]
 
 ### Using with R
 
@@ -15,13 +21,6 @@
 
 - [[Rendering Notebooks]]
 - [[Rendering Markdown]]
-
-### Additional Topics
-
-- [[Figures and Layout]]
-- [[Cross References]]
-- [[PDFs and LaTeX]]
-- [[Quarto Extensions]]
 
 
 

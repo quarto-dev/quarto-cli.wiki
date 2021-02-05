@@ -17,14 +17,15 @@
 
 - [[Rendering Rmds]]
 - [Knitr Options](https://yihui.org/knitr/)
-- [[Figures and Tables: R]]
+- [Figures and Tables](https://github.com/quarto-dev/quarto-cli/wiki/Figures-and-Tables:-R)
 
 ### Using with Jupyter
 
 - [[Jupyter with Python]]
 - [[Jupyter with Julia]]
 - [[Rendering Options]]
-- [[Figures and Tables: Jupyter]]
+- [Figures and Tables](https://github.com/quarto-dev/quarto-cli/wiki/Figures-and-Tables:-Jupyter)
+
 
 
 

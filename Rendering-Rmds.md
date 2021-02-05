@@ -42,7 +42,7 @@ Beyond the base set of knitr options, Quarto provides a number of enhancements y
 
 #### RStudio IDE
 
-In RStudio IDE v1.4 or later, documents that use `format` rather than `output` in their YAML metadata will be rendered with Quarto when **Knit** from the IDE.
+In RStudio v1.4 or later, documents that use `format` rather than `output` in their YAML metadata will be rendered with Quarto when **Knit** from the IDE.
 
 #### R Package
 

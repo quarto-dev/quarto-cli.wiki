@@ -16,6 +16,7 @@
 ### Using with R
 
 - [[Rendering Rmds]]
+- [Knitr Options](https://yihui.org/knitr/)
 
 ### Using with Jupyter
 

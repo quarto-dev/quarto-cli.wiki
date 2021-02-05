@@ -17,12 +17,14 @@
 
 - [[Rendering Rmds]]
 - [Knitr Options](https://yihui.org/knitr/)
+- [[Figures and Tables: R]]
 
 ### Using with Jupyter
 
 - [[Jupyter with Python]]
 - [[Jupyter with Julia]]
 - [[Rendering Options]]
+- [[Figures and Tables: Jupyter]]
 
 
 

@@ -6,7 +6,7 @@ Quarto is an academic, scientific, and technical publishing system built on [Pan
 
 In addition to the core capabilities of Pandoc, Quarto includes:
 
-1.  Support for embedding output from Julia, Python, and R via integration with [Jupyter](https://jupyter.org/) and [knitr](https://yihui.org/knitr/) .
+1.  Support for embedding output from Python, R, and Julia via integration with [Jupyter](https://jupyter.org/) and [knitr](https://yihui.org/knitr/) .
 2.  A project system for rendering groups of documents at once.
 3.  Flexible ways to specify rendering options, including project-wide options and per-format options.
 4.  Cross references for figures, tables, equations, sections, listings, proofs, and more.
@@ -41,9 +41,9 @@ $ ./configure-macos.sh
 
 See [[Basic Usage]] to learn the core mechanics of rendering markdown from the command line as well as how to specify different document formats.
 
-If you are a Julia or Python user, read the article on using [[Jupyter with Julia]] or [[Jupyter with Python]].
+If you are a Python or Julia user, read the article on using rendering from [[Jupyter with Python]] or [[Jupyter with Julia]].
 
-If you an R user, read the [[Using with Rmd]] article to learn how to render Rmd documents.
+If you an R user, read the [[Rendering Rmds] article to learn how to render Rmd documents with Quarto.
 
 Advanced features of Quarto are covered in these articles:
 

@@ -20,8 +20,8 @@
 
 ### Using with Jupyter
 
-- [[Getting Started: Python]]
-- [[Getting Started: Julia]]
+- [[Jupyter with Python]]
+- [[Jupyter with Julia]]
 - [[Rendering Notebooks]]
 - [[Rendering Jupyter Markdown]]
 - [[Code Cell Options]]

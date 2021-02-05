@@ -11,7 +11,7 @@ $ quarto render document.ipynb
 $ quarto render jupyter.md
 ```
 
-Note that the last variation renders a [Jupyter markdown](https://jupytext.readthedocs.io/en/latest/formats.html#jupytext-markdown) document, which is pure markdown representation of a Jupyter notebook. See [[Using with Jupyter]] for additional details on Jupyter markdown.
+Note that the last variation renders a [Jupyter Markdown](https://jupytext.readthedocs.io/en/latest/formats.html#jupytext-markdown) document, which is pure markdown representation of a Jupyter notebook.
 
 By default, Quarto renders to HTML, however any of Pandoc's over 40 [output formats](https://pandoc.org/) are supported. For example:
 

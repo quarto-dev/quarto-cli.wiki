@@ -43,7 +43,7 @@ See [[Basic Usage]] to learn the core mechanics of rendering markdown from the c
 
 If you are a Python or Julia user, read the article on using rendering from [[Jupyter with Python]] or [[Jupyter with Julia]].
 
-If you an R user, read the [[Rendering Rmds] article to learn how to render Rmd documents with Quarto.
+If you are an R user, read the [[Rendering Rmds]] article to learn how to render Rmd documents with Quarto.
 
 Advanced features of Quarto are covered in these articles:
 

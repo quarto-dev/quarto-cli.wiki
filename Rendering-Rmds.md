@@ -34,6 +34,10 @@
 
 Beyond the base set of knitr options, Quarto provides a number of enhancements you can use in your Rmd documents:
 
+-   knitr and R options in YAML
+
+-   Code Folding
+
 -   Figures and Layout
 
 -   Cross References

@@ -19,9 +19,10 @@ Discuss considerations around choosing an authoring mode.
 ### Jupyter Notebook
 
 -   YAML front matter as raw block
+-   Controlling execution (basics)
 
 ### Jupyter Markdown
 
 -   Specifying the kernel
-
-### Hybrid (Jupytext)
+-   Code chunks
+-   Using Jupytext

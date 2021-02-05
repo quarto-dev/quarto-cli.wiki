@@ -28,7 +28,7 @@
     ---
     ```
 
-    Where `format` is any of the over 40 Pandoc output formats. In addition, you will eventually be able to create custom output formats as a [[Quarto Extension]].
+    Where `format` is any of the over 40 Pandoc output formats. In addition, you will eventually be able to create custom output formats as [[Quarto Extensions]].
 
 ### Enhancements
 

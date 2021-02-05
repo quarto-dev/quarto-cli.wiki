@@ -24,7 +24,7 @@
 - [[Jupyter with Julia]]
 - [[Code Cell Options]]
 - [[Caching and Execution]]
-- [[Using with Jupytext]]
+
 
 
 

@@ -9,5 +9,3 @@
 -   Lua Filters
 
 -   Document templates
-
-  

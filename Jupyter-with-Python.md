@@ -26,3 +26,9 @@ Discuss considerations around choosing an authoring mode.
 -   Specifying the kernel
 -   Code chunks
 -   Using Jupytext
+
+## Figures and Tables
+
+-   Labeling figures / tables
+
+-   Subcaptions

@@ -25,4 +25,8 @@ Discuss considerations around choosing an authoring mode.
 -   Code chunks
 -   Using Jupytext
 
-### 
+## Figures and Tables
+
+-   Labeling figures / tables
+
+-   Subcaptions

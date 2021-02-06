@@ -44,7 +44,7 @@ bibliography: references.bib
 
 Any document rendered within the project directory will automatically inherit the metadata defined at the project level.
 
-Note that if it's more convenient you can provide multiple YAML metadata files in the `_quarto` directory and they will be merged together (this can be helpful for re-using groups of options across projects). For example, you could add a YAML file that defines a set of LaTeX compilation options
+Note that if it's more convenient you can provide multiple YAML metadata files in the `_quarto` directory and they will be merged together (this can be helpful for re-using groups of options across projects). For example, you could add a YAML file that defines a set of commonly used LaTeX compilation options
 
 ``` bash
 _quarto/
@@ -70,7 +70,7 @@ $ quarto render --to pdf
 $ quarto render myproject --to pdf
 ```
 
-If you don't want to render all of the target documents in project, or you wish to control the order of rendering more precisely, you can add a `project: render: [files]` entry to your project metadata. For example:
+If you don't want to render all of the target documents in a project, or you wish to control the order of rendering more precisely, you can add a `project: render: [files]` entry to your project metadata. For example:
 
 ``` yaml
 project:
@@ -80,7 +80,7 @@ project:
     - section2.md
 ```
 
-Note that you can use wildcards when defining the files list. For example:
+Note that you can use wildcards when defining the `render` list. For example:
 
 ``` yaml
 project:

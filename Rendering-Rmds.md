@@ -53,7 +53,9 @@ library(quarto)
 quarto_render("document.Rmd")
 ```
 
-If you are an experienced R Markdown user, you might be wondering how you would specify rendering behavior (like whether to keep intermediate .md or .tex files). There are generally Quarto equivalents for all of these options. For example:
+#### Intermediates
+
+You can control whether to keep intermediate `.md` and/or `.tex` files using the `keep-md` and `keep-tex` options:
 
 ``` yaml
 ---

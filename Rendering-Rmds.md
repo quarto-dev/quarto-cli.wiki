@@ -69,7 +69,7 @@ format:
 
 ## Enhancements
 
-Beyond the base set of knitr options, Quarto provides a number of enhancements you can use in your Rmd documents. Some of these enhancements are covered in the articles on[[Figures and Layout]] and [[Cross References]], the rest are covered here.
+Beyond the base set of knitr options, Quarto provides a number of enhancements you can use in your Rmd documents. Some of these enhancements are covered in the articles on [[Figures and Layout]] and [[Cross References]], the rest are covered here.
 
 ### Knitr & R options in YAML
 

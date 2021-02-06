@@ -125,4 +125,4 @@ summary(cars)
 
 ### More Enhancements
 
-Quarto includes a number of enhancements to figure handling and figure/table layout. See the [[Figures and Layout]] for details. Quarto also has comprehensive for cross-references to figures, tables, equations, etc. See the [[Cross References]] articles for details.
+Quarto includes a number of enhancements to figure handling and figure/table layout (see [[Figures and Layout]] for detail)s. Quarto also supports cross-references to figures, tables, equations, etc. (see [[Cross References]] for details).

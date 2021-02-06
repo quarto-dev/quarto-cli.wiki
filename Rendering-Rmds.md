@@ -34,9 +34,13 @@ Where `format` is any of the over 40 Pandoc output formats. In addition, you wil
 
 ## Rendering from R
 
-In RStudio v1.4 or later, documents that use `format` rather than `output` in their YAML metadata will be rendered with Quarto when **Knit** from the IDE.
+#### RStudio IDE
 
-You can also render from the R console using the **quarto** R package. To install the R package:
+In RStudio v1.4 or later, documents that use `format` rather than `output` in their YAML metadata will be rendered with Quarto when executing the **Knit** command from the IDE.
+
+#### R Console
+
+You can render from the R console using the **quarto** R package. To install the R package:
 
 ``` r
 remotes::install_github("quarto-dev/quarto-r")

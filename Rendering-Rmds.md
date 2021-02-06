@@ -69,7 +69,7 @@ format:
 
 ## Enhancements
 
-Beyond the base set of knitr options, Quarto provides a number of enhancements you can use in your Rmd documents:
+Beyond the base set of knitr options, Quarto provides a number of enhancements you can use in your Rmd documents. Some of these enhancements are covered in the articles on[[Figures and Layout]] and [[Cross References]], the rest are covered here.
 
 ### Knitr & R options in YAML
 
@@ -123,6 +123,4 @@ summary(cars)
 
 ### Cache Control
 
-### More
-
-Quarto includes a number of enhancements to figure handling and figure/table layout (see [[Figures and Layout]] for details). Quarto also supports cross-references to figures, tables, equations, etc. (see [[Cross References]] for details).
+### 

@@ -69,9 +69,9 @@ format:
 
 ## Enhancements
 
-Beyond the base set of knitr options, Quarto provides a number of enhancements you can use in your Rmd documents. Some of these enhancements are covered in the articles on [[Figures and Layout]] and [[Cross References]], the rest are covered below.
+Beyond the base set of knitr options, Quarto provides a number of enhancements you can use in your Rmd documents.
 
-### Knitr & R options in YAML
+### Options in YAML
 
 In R Markdown documents the setup chunk is often used to set document-wide knitr and/or R options. This works perfectly well, but does have the disadvantage of being somewhat awkward to share across all documents within a project.
 
@@ -123,4 +123,38 @@ summary(cars)
 
 ### Cache Control
 
-### 
+You can use standard [knitr cache attributes](https://bookdown.org/yihui/rmarkdown-cookbook/cache.html) to cache time consuming code chunks. In addition, you can use `quarto` command line options (or their equivalent arguments to the `quarto_render` function) to control caching behavior without changing the document's code.
+
+Use these command line options to force the use of caching on all chunks, disable the use of caching on all chunks, or to force a refresh of the cache even if it has not been invalidated:
+
+``` bash
+$ quarto render document.Rmd --cache 
+$ quarto render document.Rmd --no-cache 
+$ quarto render document.Rmd --cache-refresh 
+```
+
+Or from R using the **quarto** package:
+
+``` r
+library(quarto)
+quarto_render("document.Rmd", cache = TRUE)
+quarto_render("document.Rmd", cache = FALSE)
+quarto_render("document.Rmd", cache_refresh = TRUE)
+```
+
+You can also specify these options within a document's YAML metadata (the main advantage of this over the knitr setup chunk is that could specify caching for an [entire project](https://github.com/quarto-dev/quarto-cli/wiki/Quarto-Projects) in one place). For example:
+
+``` yaml
+---
+project:
+  name: myproject
+cache: true
+```
+
+### Figures and Layout
+
+Quarto includes a number of enhancements to figure handling, including a comprehensive system for laying out multi-row/column figure panels. See the articles on [[Figures and Layout]] for additional details.
+
+### Cross References
+
+Quarto has a built-in system for cross-references to figure, tables, equations, sections, theorems, etc. See the article on [[Cross References]] for additional details.

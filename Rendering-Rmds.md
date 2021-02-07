@@ -10,7 +10,7 @@ For R users, Quarto is designed to be highly compatible with existing [R Markdow
 
 Quarto also introduces a number of [enhancements](#enhancements) for Rmd files that are described below.
 
-An important point of divergence is that Quarto uses it's own system of output formats rather than traditional R Markdown formats. So instead of this:
+One important point of divergence is that Quarto uses it's own system of output formats rather than traditional R Markdown formats. So instead of this:
 
 ``` yaml
 ---
@@ -30,7 +30,7 @@ format:
 ---
 ```
 
-Where `format` is any of the over 40 Pandoc output formats. In addition, you will eventually be able to create custom output formats as [[Quarto Extensions]]. A new system of standard and custom formats is used in Quarto so that formats can be entirely language agnostic.
+Where `format` is any of the over 40 Pandoc output formats. In addition, you will eventually be able to create custom output formats as [[Quarto Extensions]].
 
 ## Rendering from R
 
@@ -142,7 +142,7 @@ quarto_render("document.Rmd", cache = FALSE)
 quarto_render("document.Rmd", cache_refresh = TRUE)
 ```
 
-You can also specify these options within a document's YAML metadata (the main advantage of this over the knitr setup chunk is that could specify caching for an [entire project](https://github.com/quarto-dev/quarto-cli/wiki/Quarto-Projects) in one place). For example:
+You can also specify these options within a document's YAML metadata. The main advantage of this over the knitr setup chunk is that could specify caching for an [entire project](https://github.com/quarto-dev/quarto-cli/wiki/Quarto-Projects) in one place. For example:
 
 ``` yaml
 ---
@@ -157,4 +157,4 @@ Quarto includes a number of enhancements to figure handling, including a compreh
 
 ### Cross References
 
-Quarto has a built-in system for cross-references to figure, tables, equations, sections, theorems, etc. See the article on [[Cross References]] for additional details.
+Quarto has a built-in system for cross-references to figures, tables, equations, sections, theorems, etc. See the article on [[Cross References]] for additional details.

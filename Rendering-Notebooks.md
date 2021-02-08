@@ -30,7 +30,7 @@ $ quarto render notebook.ipynb --to pdf
 $ quarto render notebook.ipynb --to docx
 ```
 
-Note that if you prefer to author in markdown but still execute code using Jupyter, this work-flow is also supported (see the [Jupyter Markdown](#jupyter-markdown) section below for details).
+Note that if you prefer to author in markdown but still execute code using Jupyter, this workflow is also supported (see the [Jupyter Markdown](#jupyter-markdown) section below for details).
 
 See the [[Basic Usage]] article for details on how to specify Pandoc output format options.
 

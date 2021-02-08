@@ -6,11 +6,13 @@
 
 -   Warnings and errors
 
-## Figures
+## Figures and Tables
 
 -   Figure sizes and formats
 
 -   Figure alignment
+
+-   Captions and sub-captions
 
 ## Execution
 

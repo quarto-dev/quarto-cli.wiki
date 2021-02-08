@@ -53,9 +53,9 @@ Quarto documents use YAML metadata to provide title, author, and date informatio
 
 To render a notebook with Quarto, it's cells need to be executed. The following sections cover the two major ways to approach this.
 
-#### Render Execution
+#### Execute During Render
 
-By default, Quarto executes cells in sequence during `quarto render` (equivalent to the **Restart Kernel and Run All Cells** command in the Jupyter notebook). This is the default behavior yielded for:
+By default, Quarto executes all cells in sequence during `quarto render` (equivalent to the **Restart Kernel and Run All Cells** command in the JupyterLab). This is the default behavior yielded for:
 
 ``` {.bash}
 $ quarto render notebook.ipynb
@@ -76,7 +76,7 @@ cache: true
 ---
 ```
 
-The cache will be used whenever the content for the notebook's code cells remains the same.
+The cache will be used whenever the contents of the notebook's code cells remains the same.
 
 You can do a render without the cache or force re-population of the cache using command line arguments:
 
@@ -85,11 +85,11 @@ $ quarto render notebook.md --no-cache
 $ quarto render notebook.md --refresh-cache
 ```
 
-####  Notebook Execution
+#### Execute in Notebook
 
 You can also specify that cells should be executed within the interactive notebook only (`quarto render` in this case never executes code, but rather uses already generated cell outputs).
 
-This is useful when cell execution is expensive, but you still want fast turnaround for Quarto renders. You can configure a document with this behavior via the `execute` YAML metadata option:
+You can configure a document with this behavior via the `execute` YAML metadata option:
 
 ``` {.yaml}
 ---
@@ -112,7 +112,7 @@ $ quarto render notebook.ipynb --execute
 
 ### Jupyter Markdown
 
-It is sometimes preferable to use a markdown representation for a Jupyter notebook. This might be for compatibility with version control systems, or because it contains lots of markdown content that is more productively authored in a text editor.
+It is sometimes preferable to use a markdown representation for a Jupyter notebook. This might be for compatibility with version control systems, or because it contains lots of markdown prose that is more productively authored in a text editor.
 
 To create a [Jupyter Markdown](https://jupytext.readthedocs.io/en/latest/formats.html#jupytext-markdown) file, just specify a kernel using the `jupyter` YAML metadata option, then add whatever markdown content and Python code you want to render. For example:
 

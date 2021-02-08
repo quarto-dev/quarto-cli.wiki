@@ -13,16 +13,15 @@
 - [[PDFs and LaTeX]]
 - [[Quarto Extensions]]
 
-### Using with R
+### Using with Knitr
 
 - [[Rendering Rmds]]
 - [Knitr Options](https://yihui.org/knitr/)
 
 ### Using with Jupyter
 
-- [[Jupyter with Python]]
-- [[Jupyter with Julia]]
-- [[Rendering Options]]
+- [[Rendering Notebooks]]
+- [[Jupyter Options]]
 
 
 

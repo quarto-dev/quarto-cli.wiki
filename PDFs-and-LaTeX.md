@@ -39,7 +39,7 @@ If you don't already have these packages installed locally, then Quarto will aut
 
 ### Quarto PDF Engine
 
-Quarto's built-in PDF compilation engine handles running LaTeX multiple times to resolve index and bibliography entries, and also performs automatic LaTeX package installation. This section describes customizing the built-in engine (see the [Alternate PDF Engines](#alterante-pdf-engines) section below for docs on using other engines).
+Quarto's built-in PDF compilation engine handles running LaTeX multiple times to resolve index and bibliography entries, and also performs automatic LaTeX package installation. This section describes customizing the built-in engine (see the [Alternate PDF Engines](#alternate-pdf-engines) section below for docs on using other engines).
 
 #### PDF Compilation
 

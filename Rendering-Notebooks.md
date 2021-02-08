@@ -110,7 +110,7 @@ If you are using `execute: false` and you want to force execution for a given re
 $ quarto render notebook.ipynb --execute
 ```
 
-### Jupyter Markdown {#jupyter-markdown}
+### Jupyter Markdown
 
 It is sometimes preferable to use a markdown representation for a Jupyter notebook. This might be for compatibility with version control systems, or because it contains lots of markdown content that is more productively authored in a text editor.
 
@@ -133,7 +133,7 @@ df
 ```
 ````
 
-To render a Jupyter Markdown document (including executing all of it's code cells):
+To render a Jupyter Markdown document (including executing all of its code cells):
 
 ``` {.bash}
 $ quarto render notebook.md
@@ -168,7 +168,7 @@ $ quarto render notebook.md --refresh-cache
 
 Jupytext enables you to have multiple synchronized representations of a notebook (e.g. .ipynb and .md). To learn more about using Jupytext see the [project documentation](https://jupytext.readthedocs.io/en/latest/install.html).
 
-If you render a document that has Jupytext synchronization enabled, Quarto will automatically call `jupytext —sync` before rendering. For example:
+If you render a document that has Jupytext synchronization enabled, Quarto will automatically call `jupytext —-sync` before rendering. For example:
 
 ``` {.bash}
 $ quarto render notebook.md

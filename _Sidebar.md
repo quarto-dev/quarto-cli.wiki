@@ -13,10 +13,10 @@
 - [[PDFs and LaTeX]]
 - [[Quarto Extensions]]
 
-### Using with Knitr
+### Using with knitr
 
 - [[Rendering Rmds]]
-- [Knitr Options](https://yihui.org/knitr/)
+- [knitr Options](https://yihui.org/knitr/)
 
 ### Using with Jupyter
 

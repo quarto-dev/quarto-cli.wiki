@@ -78,6 +78,8 @@ In R Markdown documents the setup chunk is often used to set document-wide knitr
 In Quarto documents, you can provide these options in YAML. For example:
 
 ``` yaml
+---
+title: "My Document"
 knitr:
   opts_chunk:
     fig.width: 6
@@ -85,6 +87,7 @@ knitr:
 r-options:
   width: 70
   digits: 5
+---
 ```
 
 Note that these options can also be provided on a per-format basis.

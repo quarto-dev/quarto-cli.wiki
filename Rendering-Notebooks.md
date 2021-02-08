@@ -34,7 +34,7 @@ Note that if you prefer to author in markdown but still execute code using Jupyt
 
 See the [[Basic Usage]] article for details on how to specify Pandoc output format options.
 
-See the [[Jupyter Options]] article to learn how to customize rendering output (figures, visibility of code, etc.).
+See the [[Jupyter Options]] article to learn how to customize rendering output (figures, visibility of code, etc.) and kernel execution.
 
 ## Authoring Modes
 
@@ -183,6 +183,6 @@ Executing 'notebook.ipynb'
 
 See the [[Basic Usage]] article for details on how to specify Pandoc output format options.
 
-See the [[Jupyter Options]] article to learn how to customize rendering output (figures, visibility of code, etc.).
+See the [[Jupyter Options]] article to learn how to customize rendering output (figures, visibility of code, etc.) and kernel execution.
 
 ## 

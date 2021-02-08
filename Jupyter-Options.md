@@ -20,8 +20,6 @@
 
 -   Preventing execution
 
--   Caching with jupyter-cache
-
 -   Kernel lifetimes
 
 ## Parameters

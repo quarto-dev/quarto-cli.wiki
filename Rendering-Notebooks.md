@@ -67,14 +67,9 @@ If cells are time-consuming to render, you can speed things up by using [Jupyter
 $ pip install jupyter-cache
 ```
 
-Then, add the `cache` YAML metadata option:
+Then, add `cache: true` to the YAML metadata:
 
-``` {.yaml}
----
-title: "My Notebook"
-cache: true
----
-```
+![](images/jupyter-cache-true.png)
 
 The cache will be used whenever the contents of the notebook's code cells remains the same.
 
@@ -89,14 +84,9 @@ $ quarto render notebook.md --refresh-cache
 
 You can also specify that cells should be executed within the interactive notebook only (`quarto render` in this case never executes code, but rather uses already generated cell outputs).
 
-You can configure a document with this behavior via the `execute` YAML metadata option:
+You can configure a document with this behavior by adding `execute: false` to the YAML metadata:
 
-``` {.yaml}
----
-title: "My Notebook"
-execute: false
----
-```
+![](images/jupyter-execute-false.png)
 
 Alternatively you can use the `--no-execute` flag to `quarto render`:
 

@@ -2,11 +2,11 @@
 
 ### Python
 
-If you already have Python/Jupyter installed in your environment, then you should have everything required to render Jupyter notebook with Python kernels.
+If you already have Python/Jupyter installed in your environment, then you should have everything required to render Jupyter notebooks with Python kernels.
 
 If you are in a fresh environment, install the core Quarto minimal requirements (as shown below) or if you like install the full `jupyter` package including the notebook, qtconsole, etc.:
 
-``` {.bash}
+``` {.shell}
 # quarto minimal requirements
 $ pip install jupyter_core nbformat nbclient ipykernel
 

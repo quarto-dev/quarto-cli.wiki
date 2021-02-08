@@ -34,7 +34,7 @@ Note that if you prefer to author in markdown but still execute code using Jupyt
 
 See the [[Basic Usage]] article for details on how to specify Pandoc output format options.
 
-See the [[Jupyter Options]] article to learn how to customize output (figures, visibility of code, etc.) and control kernel execution (rendering markdown without executing cells, caching, parameters, etc.).
+See the [[Jupyter Options]] article to learn how to customize rendering output (figures, visibility of code, etc.).
 
 ## Authoring Modes
 
@@ -49,16 +49,140 @@ Both of these modes are described in more detail below (as well as a hybrid mode
 
 Quarto documents use YAML metadata to provide title, author, and date information, as well as to specify output formats and their options. To add YAML metadata to a Jupyter notebook, just create a raw cell at the top of the notebook and include the metadata there. For example:
 
-#### Cell Execution
+![](images/jupyter-metadata.png)
+
+To render a notebook with Quarto, it's cells need to be executed. The following sections cover the two major ways to approach this.
+
+#### Render Execution
+
+By default, Quarto executes cells in sequence during `quarto render` (equivalent to the **Restart Kernel and Run All Cells** command in the Jupyter notebook). This is the default behavior yielded for:
+
+``` {.bash}
+$ quarto render notebook.ipynb
+```
+
+If cells are time-consuming to render, you can speed things up by using [Jupyter Cache](https://jupyter-cache.readthedocs.io/en/latest/). To do this, first install the `jupyter-cache` package:
+
+``` {.bash}
+$ pip install jupyter-cache
+```
+
+Then, add the `cache` YAML metadata option:
+
+``` {.yaml}
+---
+title: "My Notebook"
+cache: true
+---
+```
+
+The cache will be used whenever the content for the notebook's code cells remains the same.
+
+You can do a render without the cache or force re-population of the cache using command line arguments:
+
+``` {.bash}
+$ quarto render notebook.md --no-cache
+$ quarto render notebook.md --refresh-cache
+```
+
+####  Notebook Execution
+
+You can also specify that cells should be executed within the interactive notebook only (`quarto render` in this case never executes code, but rather uses already generated cell outputs).
+
+This is useful when cell execution is expensive, but you still want fast turnaround for Quarto renders. You can configure a document with this behavior via the `execute` YAML metadata option:
+
+``` {.yaml}
+---
+title: "My Notebook"
+execute: false
+---
+```
+
+Alternatively you can use the `--no-execute` flag to `quarto render`:
+
+``` {.bash}
+$ quarto render notebook.ipynb --no-execute
+```
+
+If you are using `execute: false` and you want to force execution for a given render, use this:
+
+``` {.bash}
+$ quarto render notebook.ipynb --execute
+```
 
 ### Jupyter Markdown {#jupyter-markdown}
 
--   Specifying the kernel
+It is sometimes preferable to use a markdown representation for a Jupyter notebook. This might be for compatibility with version control systems, or because it contains lots of markdown content that is more productively authored in a text editor.
 
--   Code chunks
+To create a [Jupyter Markdown](https://jupytext.readthedocs.io/en/latest/formats.html#jupytext-markdown) file, just specify a kernel using the `jupyter` YAML metadata option, then add whatever markdown content and Python code you want to render. For example:
 
-### Hybrid (Jupytext)
+```` {.markdown}
+---
+title: "My document"
+jupyter: python3
+---
 
-## 
+This is some Python code:
+
+```python 
+import pandas as pd
+d = {'one' : [1., 2., 3., 4.],
+     'two' : [4., 3., 2., 1.]}
+df = pd.DataFrame(d)
+df
+```
+````
+
+To render a Jupyter Markdown document (including executing all of it's code cells):
+
+``` {.bash}
+$ quarto render notebook.md
+```
+
+If cells are time-consuming to render, you can speed things up by using [Jupyter Cache](https://jupyter-cache.readthedocs.io/en/latest/). To do this, first install the `jupyter-cache` package:
+
+``` {.bash}
+$ pip install jupyter-cache
+```
+
+Then, add the `cache` YAML metadata option:
+
+``` {.yaml}
+---
+title: "My Notebook"
+cache: true
+jupyter: python3
+---
+```
+
+The cache will be used whenever the content for the notebook's code cells remains the same.
+
+You can do a render without the cache or force re-population of the cache using command line arguments:
+
+``` {.bash}
+$ quarto render notebook.md --no-cache
+$ quarto render notebook.md --refresh-cache
+```
+
+## Using Jupytext
+
+Jupytext enables you to have multiple synchronized representations of a notebook (e.g. .ipynb and .md). To learn more about using Jupytext see the [project documentation](https://jupytext.readthedocs.io/en/latest/install.html).
+
+If you render a document that has Jupytext synchronization enabled, Quarto will automatically call `jupytext —sync` before rendering. For example:
+
+``` {.bash}
+$ quarto render notebook.md
+[jupytext] Syncing ipynb,md...Done
+
+Executing 'notebook.ipynb'
+  Cell 1/2...Done
+  Cell 2/2...Done
+```
+
+## Learning More
+
+See the [[Basic Usage]] article for details on how to specify Pandoc output format options.
+
+See the [[Jupyter Options]] article to learn how to customize rendering output (figures, visibility of code, etc.).
 
 ## 

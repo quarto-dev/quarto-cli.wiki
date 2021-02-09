@@ -1,10 +1,90 @@
+## Overview
+
+This article describes how to specify options that control a wide variety of rendering behaviors, including:
+
+1.  Whether code is hidden, shown, or folded.
+2.  How to treat warnings and errors in output.
+3.  Specifying the size, alignment, and captions for figures.
+4.  Declaring render-time notebook parameters
+5.  Whether intermediate files (e.g. .md, .tex, and .ipynb) are preserved.
+
+Most options can be specified at the document level or the cell level. You'll edit these options differently depending on whether you are using the standard Jupyter Notebook UI or Jupyter Markdown.
+
 ## Output
 
--   Hiding and showing content
+### Hiding and Showing Content
 
--   Code folding
+There are a number of tags available that control the display of cells in rendered documents:
 
--   Warnings and errors
++---------------------------------+------------------------------------------------+
+| Options                         | Description                                    |
++=================================+================================================+
+| `show-code` `hide-code`         | Show or hide cell code                         |
++---------------------------------+------------------------------------------------+
+| `show-output` `hide-output`     | Show or hide cell output                       |
++---------------------------------+------------------------------------------------+
+| `show-warnings` `hide-warnings` | Show or hide warnings emitted during execution |
++---------------------------------+------------------------------------------------+
+| `hide-cell`                     | Hide cell entirely (all code and output)       |
++---------------------------------+------------------------------------------------+
+
+These can all be set on document or per-cell level. For example, to hide all code and warnings at a document level:
+
+``` {.yaml}
+---
+title: "My document"
+jupyter: python3"
+hide-code: true
+hide-warnings: true
+---
+```
+
+To hide code and warnings for an individual cell:
+
+```` {.python}
+```python tags=["hide-code", "hide-warnings"]
+import pandas as pd
+d = {'one' : [1., 2., 3., 4.],
+     'two' : [4., 3., 2., 1.]}
+df = pd.DataFrame(d)
+df
+```
+````
+
+```{=html}
+<!--
+### Code Folding
+
+For HTML output, Quarto enables you to specify that code is included in the document but hidden by default using the `<details>` tag. For example:
+
+To specify that all cells within a document should use code folding, use the `fold-code` option:
+
+``` {.yaml}
+---
+format:
+  html:
+    fold-code: true
+---
+```
+You can also set code folding on a per-cell basis with the `fold` attribute:
+
+```` {.python}
+```python fold=true
+import pandas as pd
+d = {'one' : [1., 2., 3., 4.],
+     'two' : [4., 3., 2., 1.]}
+df = pd.DataFrame(d)
+df
+```
+````
+
+Pass a string for `fold` to use a custom caption for the `<details>` tag:
+
+\``{.python}`python fold="View the code" \# code here
+
+--\> \`\`\` \#\#\# Allowing Errors
+
+By default, rendering terminates when a runtime error is encountered while executing a cell. In some cases however
 
 ## Figures and Tables
 
@@ -16,13 +96,15 @@
 
 ## Execution
 
--   Display-only chunks
-
 -   Preventing execution
+
+-   Cacheing
 
 -   Kernel lifetimes
 
 ## Parameters
+
+-   Papermill parameter blocks
 
 ## Intermediates
 

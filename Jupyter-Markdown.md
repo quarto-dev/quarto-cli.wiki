@@ -1,3 +1,13 @@
+## Introduction
+
+To author dynamic Jupyter documents for Quarto, you use [Jupyter Markdown](https://jupytext.readthedocs.io/en/latest/formats.html#jupytext-markdown), which is a pure markdown representation of a Jupyter Notebook. Markdown notebooks are easier to use with version control and can be edited in your favorite markdown editor.
+
+Jupyter Markdown is just standard markdown with a `jupyter` YAML metadata option to specify which kernel to use for execution:
+
+You can also use Quarto to export conventional Jupyter Notebooks (.ipynb files). See the article on [[Exporting Notebooks]] for additional details.
+
+To create a [Jupyter Markdown](https://jupytext.readthedocs.io/en/latest/formats.html#jupytext-markdown) file, just specify a kernel using the `jupyter` YAML metadata option, then add whatever markdown content and Python code you want to render. For example:
+
 ## Getting Started
 
 ### Python
@@ -100,7 +110,7 @@ If you are using `execute: false` and you want to force execution for a given re
 $ quarto render notebook.ipynb --execute
 ```
 
-### Jupyter Markdown
+### Jupyter Markdown {#jupyter-markdown}
 
 It is sometimes preferable to use a markdown representation for a Jupyter notebook. This might be for compatibility with version control systems, or because it contains lots of markdown prose that is more productively authored in a text editor.
 

@@ -2,16 +2,14 @@
 
 ## Rendering Documents
 
-You can use the `quarto render` command to render HTML, PDF, Word and many other output formats from plain markdown, Rmd documents, or Jupyter notebooks:
+You can use the `quarto render` command to render HTML, PDF, Word and many other output formats from plain markdown, Rmd documents, Jupyter Markdown (a pure markdown representation of a notebook), or a Jupyter Notebook:
 
 ``` bash
 $ quarto render document.md
 $ quarto render document.Rmd
-$ quarto render document.ipynb
 $ quarto render jupyter.md
+$ quarto render jupyter.ipynb
 ```
-
-Note that the last variation renders a [Jupyter Markdown](https://jupytext.readthedocs.io/en/latest/formats.html#jupytext-markdown) document, which is pure markdown representation of a Jupyter notebook.
 
 By default, Quarto renders to HTML, however any of Pandoc's over 40 [output formats](https://pandoc.org/) are supported. For example:
 
@@ -43,7 +41,7 @@ number-sections: true
 If you do this then the following command is equivalent to the previous example (but no options are provided on the command line b/c they are already defined in YAML):
 
 ``` bash
-$ quarto render document.ipynb
+$ quarto render document.md
 ```
 
 Options may include any of the defined Pandoc metadata [variables](https://pandoc.org/MANUAL.html#variables) or [defaults](https://pandoc.org/MANUAL.html#default-files). For example, here we take advantage of quite a few more options for PDF generation:
@@ -108,7 +106,7 @@ Note that you can share format options across a set of documents using [[Quarto 
 
 ## Next Steps
 
-If you are a Python or Julia user, read the article on [[Rendering Notebooks]] to learn how to render Jupyter notebooks.
+If you are a Python or Julia user, read the article on [[Jupyter Markdown]] to learn how to use Quarto with Jupyter.
 
 If you are an R user, read the [[Rendering Rmds]] article to learn how to render Rmd documents with Quarto.
 

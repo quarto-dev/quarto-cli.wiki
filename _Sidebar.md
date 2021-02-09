@@ -20,8 +20,11 @@
 
 ### Using with Jupyter
 
-- [[Rendering Notebooks]]
+- [[Jupyter Markdown]]
 - [[Jupyter Options]]
+- [[Notebook Export]]
+
+
 
 
 

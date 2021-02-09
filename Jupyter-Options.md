@@ -10,7 +10,7 @@ This article describes how to specify options that control a wide variety of ren
 4.  Declaring render-time notebook parameters
 5.  Whether intermediate files (e.g. .md, .tex, and .ipynb) are preserved.
 
-Most options can be specified at the document level or the cell level. You'll edit these options differently depending on whether you are using the standard Jupyter Notebook UI or Jupyter Markdown.
+Most options can be specified at the document level or the cell level.
 
 ## Output
 

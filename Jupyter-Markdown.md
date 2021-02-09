@@ -60,8 +60,6 @@ jupyter: python3"
 ---
 ```
 
-### Options
-
 See the [[Basic Usage]] article for details on how to specify Pandoc output format options.
 
 See the [[Jupyter Options]] article to learn how to set options for:

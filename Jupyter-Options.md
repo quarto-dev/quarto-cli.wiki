@@ -38,7 +38,7 @@ hide-warnings: true
 
 To hide code and warnings for an individual cell:
 
-```` {.python}
+```` python
 ```python tags=["hide-code", "hide-warnings"]
 import pandas as pd
 d = {'one' : [1., 2., 3., 4.],
@@ -66,7 +66,7 @@ format:
 
 You can also set code folding on a per-cell basis with the `fold` attribute:
 
-```` {.python}
+```` python
 ```python fold=true
 import pandas as pd
 d = {'one' : [1., 2., 3., 4.],
@@ -78,7 +78,7 @@ df
 
 Pass a string for `fold` to use a custom caption for the `<details>` tag:
 
-```` {.python}
+```` python
 ```python fold="View the code" 
 1 + 1
 ```

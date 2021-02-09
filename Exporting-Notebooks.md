@@ -10,7 +10,7 @@ $ quarto render notebook.ipynb --to pdf
 $ quarto render notebook.ipynb --to docx
 ```
 
-By default, Quarto will not re-execute the code cells in the notebook. If you want to execute the code during render, use the `--execute` flag. For example:
+By default, Quarto will not re-execute the code cells in the notebook. If you want to execute code cells during render, specify the `--execute` flag. For example:
 
 ``` bash
 $ quarto render notebook.ipynb --execute

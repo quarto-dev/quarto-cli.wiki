@@ -16,12 +16,17 @@ Most options can be specified at the document level or the cell level. You'll ed
 
 There are a number of tags available that control the display of cells in rendered documents:
 
++---------------------------------+------------------------------------------------+
 | Options                         | Description                                    |
-|---------------------------------|------------------------------------------------|
++=================================+================================================+
 | `show-code` `hide-code`         | Show or hide cell code                         |
++---------------------------------+------------------------------------------------+
 | `show-output` `hide-output`     | Show or hide cell output                       |
++---------------------------------+------------------------------------------------+
 | `show-warnings` `hide-warnings` | Show or hide warnings emitted during execution |
++---------------------------------+------------------------------------------------+
 | `hide-cell`                     | Hide cell entirely (all code and output)       |
++---------------------------------+------------------------------------------------+
 
 These can all be set on document or per-cell level. For example, to hide all code and warnings at a document level:
 
@@ -46,11 +51,11 @@ df
 ```
 ````
 
-```{=html}
-<!--
 ### Code Folding
 
 For HTML output, Quarto enables you to specify that code is included in the document but hidden by default using the `<details>` tag. For example:
+
+![](images/code-fold-jupyter.png)
 
 To specify that all cells within a document should use code folding, use the `fold-code` option:
 
@@ -61,6 +66,7 @@ format:
     fold-code: true
 ---
 ```
+
 You can also set code folding on a per-cell basis with the `fold` attribute:
 
 ```` {.python}
@@ -77,7 +83,7 @@ Pass a string for `fold` to use a custom caption for the `<details>` tag:
 
 ```` {.python}
 ```python fold="View the code" 
-# code here
+1 + 1
 ```
 ````
 

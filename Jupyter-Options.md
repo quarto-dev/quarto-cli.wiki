@@ -1,3 +1,5 @@
+<!-- -*- mode: gfm -*- -->
+
 ## Overview
 
 This article describes how to specify options that control a wide variety of rendering behaviors, including:
@@ -16,17 +18,12 @@ Most options can be specified at the document level or the cell level. You'll ed
 
 There are a number of tags available that control the display of cells in rendered documents:
 
-+---------------------------------+------------------------------------------------+
-| Options                         | Description                                    |
-+=================================+================================================+
-| `show-code` `hide-code`         | Show or hide cell code                         |
-+---------------------------------+------------------------------------------------+
-| `show-output` `hide-output`     | Show or hide cell output                       |
-+---------------------------------+------------------------------------------------+
-| `show-warnings` `hide-warnings` | Show or hide warnings emitted during execution |
-+---------------------------------+------------------------------------------------+
-| `hide-cell`                     | Hide cell entirely (all code and output)       |
-+---------------------------------+------------------------------------------------+
+| Options                         | Description                              |
+|---------------------------------|------------------------------------------|
+| `show-code` `hide-code`         | Show or hide cell code                   |
+| `show-output` `hide-output`     | Show or hide cell output                 |
+| `show-warnings` `hide-warnings` | Show or hide warnings / stderr           |
+| `hide-cell`                     | Hide cell entirely (all code and output) |
 
 These can all be set on document or per-cell level. For example, to hide all code and warnings at a document level:
 

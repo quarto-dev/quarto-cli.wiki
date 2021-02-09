@@ -55,7 +55,7 @@ To render a notebook with Quarto, it's cells need to be executed. The following 
 
 #### Execute During Render
 
-By default, Quarto executes all cells in sequence during `quarto render` (equivalent to the **Restart Kernel and Run All Cells** command in the JupyterLab). This is the default behavior yielded for:
+By default, Quarto executes all cells in sequence during `quarto render` (equivalent to the **Restart Kernel and Run All Cells** command in the JupyterLab). This is the behavior you get by default when executing a render from the command line:
 
 ``` {.bash}
 $ quarto render notebook.ipynb
@@ -106,22 +106,7 @@ It is sometimes preferable to use a markdown representation for a Jupyter notebo
 
 To create a [Jupyter Markdown](https://jupytext.readthedocs.io/en/latest/formats.html#jupytext-markdown) file, just specify a kernel using the `jupyter` YAML metadata option, then add whatever markdown content and Python code you want to render. For example:
 
-```` {.markdown}
----
-title: "My document"
-jupyter: python3
----
-
-This is some Python code:
-
-```python 
-import pandas as pd
-d = {'one' : [1., 2., 3., 4.],
-     'two' : [4., 3., 2., 1.]}
-df = pd.DataFrame(d)
-df
-```
-````
+![](images/jupyter-md.png)
 
 To render a Jupyter Markdown document (including executing all of its code cells):
 
@@ -137,13 +122,7 @@ $ pip install jupyter-cache
 
 Then, add the `cache` YAML metadata option:
 
-``` {.yaml}
----
-title: "My Notebook"
-cache: true
-jupyter: python3
----
-```
+![](images/jupyter-md-cache.png)
 
 The cache will be used whenever the content for the notebook's code cells remains the same.
 

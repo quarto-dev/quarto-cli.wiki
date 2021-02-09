@@ -50,17 +50,27 @@ $ quarto render notebook.md --to pdf
 $ quarto render notebook.md --to docx
 ```
 
+During rendering your Jupyter Markdown file will be converted into a notebook file (.ipynb) and then executed using the Jupyter kernel. By default, this file is considered temporary and removed after render. If you wish to keep it, specify the `keep-ipynb` option:
+
+``` yaml
+---
+title: "My document"
+keep-ipynb: true
+jupyter: python3"
+---
+```
+
+### Options
+
 See the [[Basic Usage]] article for details on how to specify Pandoc output format options.
 
-There are a wide variety of options available to control the following:
+See the [[Jupyter Options]] article to learn how to set options for:
 
 1.  Whether code is hidden, shown, or folded.
 2.  How to treat warnings and errors in output.
 3.  Specifying the size, alignment, and captions for figures.
 4.  Declaring render-time notebook parameters
 5.  Whether intermediate files (e.g. .md, .tex, and .ipynb) are preserved.
-
-See the [[Jupyter Options]] article to learn how to use these options.
 
 ## Jupyter Cache
 

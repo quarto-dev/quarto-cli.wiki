@@ -30,9 +30,9 @@ These can all be set on document or per-cell level. For example, to hide all cod
 ``` yaml
 ---
 title: "My document"
-jupyter: python3"
 hide-code: true
 hide-warnings: true
+jupyter: python3"
 ---
 ```
 
@@ -58,9 +58,11 @@ To specify that all cells within a document should use code folding, use the `fo
 
 ``` yaml
 ---
+title: "My Document"
 format:
   html:
     fold-code: true
+jupyter: python3
 ---
 ```
 
@@ -86,7 +88,23 @@ Pass a string for `fold` to use a custom caption for the `<details>` tag:
 
 ### Allowing Errors
 
-By default, rendering terminates when a runtime error is encountered while executing a cell. In some cases however
+By default, rendering terminates when a runtime error is encountered while executing a cell. In some cases however you want to actually display errors and continue (e.g. if you are writing a tutorial and want to show errors explicitly). Use the `allow-errors` option to continue execution after errors (and print the error message in the output):
+
+``` yaml
+---
+title: "My Document"
+allow-errors: true
+jupyter: python3
+---
+```
+
+You can also use the `"allow-errors"` tag to do this on a per-cell basis:
+
+```` python
+```python tags=["allow-errors"]
+1 / 0
+```
+````
 
 ## Figures and Tables
 

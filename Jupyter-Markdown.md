@@ -2,7 +2,7 @@
 
 ## Introduction
 
-To author dynamic Jupyter documents for Quarto, you use [Jupyter Markdown](https://jupytext.readthedocs.io/en/latest/formats.html#jupytext-markdown), which is a pure markdown representation of a Jupyter Notebook. Markdown notebooks are easier to use with version control and can be edited in your favorite markdown editor.
+To author dynamic Jupyter documents for Quarto, you use [Jupyter Markdown](https://jupytext.readthedocs.io/en/latest/formats.html#jupytext-markdown), which is a pure markdown representation of a Jupyter Notebook. Markdown notebooks are easier to use with version control nand can be edited in your favorite markdown editor.
 
 Jupyter Markdown is just standard markdown with a `jupyter` YAML metadata option to specify which kernel to use, and one or more code blocks to be executed:
 

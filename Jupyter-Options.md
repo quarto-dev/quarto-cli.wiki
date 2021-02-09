@@ -16,17 +16,12 @@ Most options can be specified at the document level or the cell level. You'll ed
 
 There are a number of tags available that control the display of cells in rendered documents:
 
-+---------------------------------+------------------------------------------------+
 | Options                         | Description                                    |
-+=================================+================================================+
+|---------------------------------|------------------------------------------------|
 | `show-code` `hide-code`         | Show or hide cell code                         |
-+---------------------------------+------------------------------------------------+
 | `show-output` `hide-output`     | Show or hide cell output                       |
-+---------------------------------+------------------------------------------------+
 | `show-warnings` `hide-warnings` | Show or hide warnings emitted during execution |
-+---------------------------------+------------------------------------------------+
 | `hide-cell`                     | Hide cell entirely (all code and output)       |
-+---------------------------------+------------------------------------------------+
 
 These can all be set on document or per-cell level. For example, to hide all code and warnings at a document level:
 
@@ -80,9 +75,13 @@ df
 
 Pass a string for `fold` to use a custom caption for the `<details>` tag:
 
-\``{.python}`python fold="View the code" \# code here
+```` {.python}
+```python fold="View the code" 
+# code here
+```
+````
 
---\> \`\`\` \#\#\# Allowing Errors
+### Allowing Errors
 
 By default, rendering terminates when a runtime error is encountered while executing a cell. In some cases however
 

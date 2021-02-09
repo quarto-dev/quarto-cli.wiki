@@ -22,7 +22,7 @@
 
 - [[Jupyter Markdown]]
 - [[Jupyter Options]]
-- [[Notebook Export]]
+- [[Exporting Notebooks]]
 
 
 

@@ -27,7 +27,7 @@ There are a number of tags available that control the display of cells in render
 
 These can all be set on document or per-cell level. For example, to hide all code and warnings at a document level:
 
-``` {.yaml}
+``` yaml
 ---
 title: "My document"
 jupyter: python3"
@@ -56,7 +56,7 @@ For HTML output, Quarto enables you to specify that code is included in the docu
 
 To specify that all cells within a document should use code folding, use the `fold-code` option:
 
-``` {.yaml}
+``` yaml
 ---
 format:
   html:

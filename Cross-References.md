@@ -22,6 +22,15 @@ Quarto enables you to create cross-references to figures, tables, equations, sec
 
 Quarto's syntax for cross-references is based on [pandoc-crossref](https://github.com/lierdakil/pandoc-crossref) (which is in turn based on this discussion: <https://github.com/jgm/pandoc/issues/813>). In addition, Quarto includes support for referencing raw HTML and LaTeX figures and tables, as well as referencing theorems and proofs.
 
+Note that cross-references are processed by default for all Quarto documents. To disable cross-references, specify `crossref: false` in document metadata. For example:
+
+``` yaml
+---
+title: "My Document"
+crossref: false
+---
+```
+
 ## Figures
 
 As described above, this is the markdown used to create a cross-referenceable figure and then refer to it:

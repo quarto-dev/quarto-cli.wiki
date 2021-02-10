@@ -38,7 +38,7 @@ There are a number of LaTeX packages that provide custom figure environments. Fo
 
 ``` markdown
 ---
-title: "Sidenote"
+title: "Sidenotes"
 format:
   pdf:
     header-includes: |

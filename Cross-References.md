@@ -184,13 +184,116 @@ kable(head(pressure), caption = "Pressure {#tbl:pressure}")
 
 ## Equations
 
+Provide an `#eq:` label immediate after an equation to make it referenceable. For example:
+
+``` markdown
+Black-Scholes (@eq:black-scholes) is a mathematical model that seeks to explain the behavior of financial derivatives, most commonly options:
+
+$$
+\frac{\partial \mathrm C}{ \partial \mathrm t } + \frac{1}{2}\sigma^{2} \mathrm S^{2} \frac{\partial^{2} \mathrm C}{\partial \mathrm C^2}
+	+ \mathrm r \mathrm S \frac{\partial \mathrm C}{\partial \mathrm S}\ =
+	\mathrm r \mathrm C 
+$$ {#eq:black-scholes}
+```
+
+<img src="images/crossref-equation.png" width="600"/>
+
+Note that the equation number is included (via `\qquad`) in the right margin of the equation.
+
 ## Sections
+
+To reference a section, add a `#sec:` identifier to any heading. For example:
+
+``` markdown
+## Introduction {#sec:introduction}
+
+See @sec:introduction for additional context.
+```
+
+Note that when using section references, you will also need to enable the `number-sections` option (so that section numbering is visible to readers). For example:
+
+``` yaml
+---
+title: "My Document"
+number-sections: true
+---
+```
 
 ## Code Listings
 
-## Theorems
+To create a referenceable code block, add a `#lst:` identifier along with a `lst.cap` attribute. For example:
+
+```` markdown
+```{#lst:customers .sql lst.cap="Customers Query"}
+SELECT * FROM Customers
+```
+
+Then we query the customers database (@lst:customers).
+````
+
+## Theorems and Proofs
+
+Theorems are commonly used in articles and books in mathematics. To include referenceable theorem, create a div with a `#thm:` label (or one of other theorem-type labels described below) and `name` attribute. You can include any content you like within the div. For example:
+
+``` markdown
+::: {#thm:line name="Line"}
+The equation of any straight line, called a linear equation, can be written as:
+
+$$
+y = mx + b
+$$
+:::
+
+See @thm:line.
+```
+
+<img src="images/crossref-theorem.png" width="600"/>
+
+For LaTeX output, the [amsthm](https://ctan.org/pkg/amsthm?lang=en) package is used for typesetting theorems. For other formats an appropriate treatment is used (the above is an example of HTML output).
+
+There are a number of theorem variations supported, each with their own label prefix:
+
+| **Label Prefix** | **Printed Name** | **LaTeX Environment** |
+|------------------|------------------|-----------------------|
+| `#thm:`          | Theorem          | theorem               |
+| `#lem`           | Lemma            | lemma                 |
+| `#cor`           | Corollary        | corollary             |
+| `#prp`           | Proposition      | proposition           |
+| `#cnj`           | Conjecture       | conjecture            |
+| `#def`           | Definition       | definition            |
+| `#exm`           | Example          | example               |
+| `#exr`           | Exercise         | exercise              |
 
 ## References
+
+The examples above have all used the default treatment for inline references , which is to use a short abbreviation for each object type (e.g. "fig. 1", "tbl. 1", etc.). You can customize these inline references in a number of ways. You do this by either changing the syntax of the inline reference or setting a global option.
+
+Here are the various ways to compose a cross-reference:
+
+| Type          | Syntax                   | Output   |
+|---------------|--------------------------|----------|
+| Default       | `@fig:elephant`          | fig. 1   |
+| Capitalized   | `@Fig:elephant`          | Fig. 1   |
+| Custom Prefix | `[Figure @fig:elephant]` | Figure 1 |
+| No Prefix     | `-@fig:elephant`         | 1        |
+
+You can also group cross references using the following syntax:
+
+``` markdown
+As illustrated in [@fig:elephant; @fig:panther; @fig:rabbit].
+```
+
+There are a number of options that can be used to further customize the treatment of cross-references. See the section below on [cross-reference options](#references-2) for additional details.
+
+-   Capitalization
+
+-   Custom prefix
+
+-   No prefix
+
+-   Multiple references
+
+-   
 
 -   Referencing labels
 
@@ -198,12 +301,14 @@ kable(head(pressure), caption = "Pressure {#tbl:pressure}")
 
 -   Multiple references
 
+## Chapter Numbering
+
+## Lists
+
 ## Options
 
--   Chapters
+### Captions
 
--   Caption/label format
+### References
 
--   Reference format
-
--   Numbering
+### Numbering

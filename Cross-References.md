@@ -283,7 +283,7 @@ You can also group cross references using the following syntax:
 As illustrated in [@fig:elephant; @fig:panther; @fig:rabbit].
 ```
 
-There are a number of options that can be used to further customize the treatment of cross-references. See the section below on [cross-reference options](#references-2) for additional details.
+There are a number of options that can be used to further customize the treatment of cross-references. See the section below on [Reference Options](#references-1) for additional details.
 
 -   Capitalization
 

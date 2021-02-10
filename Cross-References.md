@@ -53,7 +53,7 @@ Here is what this looks like when rendered as HTML:
 
 <img src="images/crossref-subfigures.png" width="600"/>
 
-Note that we also used a `layout.ncol` attribute to specify a two-column layout. See the article on [[Figures and Layout]] for more details on laying out figures.
+Note that we also used a `layout.ncol` attribute to specify a two-column layout. See the article on [[Figures and Layout]] for more details on laying out panels of figures.
 
 ### Jupyter
 
@@ -90,7 +90,7 @@ See @fig:plots for examples. In particular, @fig:plots-2.
 
 <img src="images/crossref-subfigures-jupyter.png" width="600"/>
 
-Note that subfigure reference labels are created automatically based on the main chunk label (e.g. `@fig:plots-2`).
+Note that subfigure reference labels are created automatically based on the main chunk label (e.g. `@fig:plots-1`, `@fig:plots-2`, etc.).
 
 ### knitr
 
@@ -120,7 +120,7 @@ See @fig:plots for examples. In particular, @fig:plots-2.
 
 <img src="images/crossref-subfigures-r.png" width="600"/>
 
-Note that subfigure reference labels are created automatically based on the main chunk label (e.g. `@fig:plots-2`).
+Note that subfigure reference labels are created automatically based on the main chunk label (e.g. `@fig:plots-1`, `@fig:plots-2`, etc.).
 
 ## Tables
 

@@ -266,9 +266,9 @@ There are a number of theorem variations supported, each with their own label pr
 
 ## References
 
-The examples above have all used the default treatment for inline references , which is to use a short abbreviation for each object type (e.g. "fig. 1", "tbl. 1", etc.). You can customize these inline references in a number of ways. You do this by either changing the syntax of the inline reference or setting a global option.
+The examples above have all used the default syntax for inline references (e.g. `@fig:elephant`), which results in the use a short abbreviation for each object type (e.g. "fig. 1", "tbl. 1", etc.).
 
-Here are the various ways to compose a cross-reference:
+You can customize the appearance of inline references by either changing the syntax of the inline reference or by setting options. Here are the various ways to compose a cross-reference and their resulting output:
 
 | Type          | Syntax                   | Output   |
 |---------------|--------------------------|----------|

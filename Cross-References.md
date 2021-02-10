@@ -285,22 +285,6 @@ As illustrated in [@fig:elephant; @fig:panther; @fig:rabbit].
 
 There are a number of options that can be used to further customize the treatment of cross-references. See the section below on [Reference Options](#references-1) for additional details.
 
--   Capitalization
-
--   Custom prefix
-
--   No prefix
-
--   Multiple references
-
--   
-
--   Referencing labels
-
--   Customizing reference text
-
--   Multiple references
-
 ## Chapter Numbering
 
 ## Lists

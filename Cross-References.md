@@ -43,7 +43,7 @@ See @fig:elephant for an illustration.
 
 ### Subfigures
 
-You may want to create a figure composed of multiple subfigures. To do this, enclose the figures in a div (with it's own caption) and give each figure it's own caption and label. You can then refer to either the entire figure in a reference or a single subfigure:
+You may want to create a figure composed of multiple subfigures. To do this, enclose the figures in a div (with it's own label and caption) and give each subfigure it's own label and caption. You can then refer to either the entire figure in a reference or a single subfigure:
 
 ``` markdown
 ::: {#fig:elephants layout.ncol=2}
@@ -62,11 +62,11 @@ Here is what this looks like when rendered as HTML:
 
 <img src="images/crossref-subfigures.png" width="600"/>
 
-Note that we also used a `layout.ncol` attribute to specify a two-column layout. See the article on [[Figures and Layout]] for more details on laying out panels of figures.
+Note that we also used the `layout.ncol` attribute to specify a two-column layout. See the article on [[Figures and Layout]] for more details on laying out panels of figures.
 
 ### Jupyter
 
-Figures produced by Jupyter and knitr (see section below) can also be cross-referenced.
+Figures produced by Jupyter and knitr can also be cross-referenced.
 
 To reference figure output from a Jupyter code cell, add the `label` attribute to provide an identifier, and the `fig.cap` attribute to provide a caption. For example:
 
@@ -103,7 +103,7 @@ Note that subfigure reference labels are created automatically based on the main
 
 ### knitr
 
-To reference figure output from an Rmd code chunk, add a `#fig:` chunk label along with the `fig.cap` attribute:
+To reference figure output from a knitr code chunk, add a `#fig:` chunk label along with the `fig.cap` attribute:
 
 ```` markdown
 ```{r #fig:plot, fig.cap="Plot"}
@@ -177,6 +177,8 @@ See @tbl:panel for details, especially @tbl:second.
 
 <img src="images/crossref-subtable.png" width="600"/>
 
+Note that the "Main Caption" for the table is provided as the last block within the containing div.
+
 ### Jupyter and knitr
 
 You can also cross-reference tables created from code executed via knitr or Jupyter. To do this, add a `tbl.cap` attribute and include `#tbl:` labels within the captions of the sub-tables. For example:
@@ -193,15 +195,16 @@ kable(head(pressure), caption = "Pressure {#tbl:pressure}")
 
 ## Equations
 
-Provide an `#eq:` label immediate after an equation to make it referenceable. For example:
+Provide an `#eq:` label immediately after an equation to make it referenceable. For example:
 
 ``` markdown
 Black-Scholes (@eq:black-scholes) is a mathematical model that seeks to explain the behavior of financial derivatives, most commonly options:
 
 $$
-\frac{\partial \mathrm C}{ \partial \mathrm t } + \frac{1}{2}\sigma^{2} \mathrm S^{2} \frac{\partial^{2} \mathrm C}{\partial \mathrm C^2}
-	+ \mathrm r \mathrm S \frac{\partial \mathrm C}{\partial \mathrm S}\ =
-	\mathrm r \mathrm C 
+\frac{\partial \mathrm C}{ \partial \mathrm t } + \frac{1}{2}\sigma^{2} \mathrm S^{2}
+\frac{\partial^{2} \mathrm C}{\partial \mathrm C^2}
+  + \mathrm r \mathrm S \frac{\partial \mathrm C}{\partial \mathrm S}\ =
+  \mathrm r \mathrm C 
 $$ {#eq:black-scholes}
 ```
 
@@ -219,7 +222,7 @@ To reference a section, add a `#sec:` identifier to any heading. For example:
 See @sec:introduction for additional context.
 ```
 
-Note that when using section references, you will also need to enable the `number-sections` option (so that section numbering is visible to readers). For example:
+Note that when using section cross-references, you will also need to enable the `number-sections` option (so that section numbering is visible to readers). For example:
 
 ``` yaml
 ---
@@ -242,7 +245,7 @@ Then we query the customers database (@lst:customers).
 
 ## Theorems and Proofs
 
-Theorems are commonly used in articles and books in mathematics. To include referenceable theorem, create a div with a `#thm:` label (or one of other theorem-type labels described below) and `name` attribute. You can include any content you like within the div. For example:
+Theorems are commonly used in articles and books in mathematics. To include a referenceable theorem, create a div with a `#thm:` label (or one of other theorem-type labels described below) and `name` attribute. You can include any content you like within the div. For example:
 
 ``` markdown
 ::: {#thm:line name="Line"}
@@ -296,7 +299,7 @@ There are a number of options that can be used to further customize the treatmen
 
 ## Chapter Numbering
 
-You can use the `crossref: chapters` option to indicate that top-level headings (H1) in your document correspond to chapters, and that cross-references should be sub-numbered based by chapter. For example:
+You can use the `crossref: chapters` option to indicate that top-level headings (H1) in your document correspond to chapters, and that cross-references should be sub-numbered by chapter. For example:
 
 ``` markdown
 ---
@@ -317,7 +320,7 @@ See @fig:elephant for an illustration.
 
 ## Lists
 
-For LaTeX / PDF output, you can use the raw LaTeX commands `\listoffigures`, `\listoftables` and `\listoflistings`, which produce document-wide listings of all figures, tables, etc. You can use the `lof-title`, `lot-title`, and `lol-title` crossref options to customize the title of the listing.
+For LaTeX / PDF output, you can use the raw LaTeX commands `\listoffigures`, `\listoftables` and `\listoflistings` to produce listings of all figures, tables, etc. within a document. You can use the `lof-title`, `lot-title`, and `lol-title` crossref options to customize the title of the listing.
 
 For example:
 
@@ -336,7 +339,7 @@ Note that the default titles for the lists use the form displayed above (i.e. "L
 
 ## Options
 
-There are a wide variety of options available for customizing caption labels and reference text and numbering. These options are all specified within the `crossref` key of document metadata.
+There are a wide variety of options available for customizing caption labels and references. These options are all specified within the `crossref` key of document metadata.
 
 ### Titles
 

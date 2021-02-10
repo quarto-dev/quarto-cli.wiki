@@ -70,9 +70,9 @@ If you have several figures that appear as a group, you can create a figure div 
 ``` markdown
 ::: {#fig:elephants layout.ncol=2}
 
-![Surus](surus.webp){#fig:surus}
+![Surus](surus.png){#fig:surus}
 
-![Hanno](hanno.webp){#fig:hanno}
+![Hanno](hanno.png){#fig:hanno}
 
 Famous Elephants
 :::
@@ -86,15 +86,145 @@ Note that we also used a `layout.ncol` attribute to specify a two-column layout.
 
 ## Figure Panels
 
--   Layout
+Above we demonstrate laying out two side-by-side figures with subcaptions and a main caption. You may or may not want the caption / subcaption treatment, and you might also want to use multiple rows of figures. All of these variations are possible.
 
--   Subcaptions
+To layout two figures with their own standalone captions (and no main caption), just eliminate the `#fig` identifiers and main caption at the bottom:
+
+``` markdown
+::: {layout.ncol=2}
+![Surus](surus.png)
+
+![Hanno](hanno.png)
+:::
+```
+
+<img src="images/elephant-figures-no-subcaption.png" width="600"/>
+
+You can also eliminate the captions entirely:
+
+``` markdown
+::: {layout.ncol=2}
+![](surus.png)
+
+![](hanno.png)
+:::
+```
+
+#### Multiple Rows
+
+If you have more than 2 images, you might want to lay them out across multiple rows. You can do this using the `layout.nrow` attribute. For example:
+
+``` markdown
+::: {layout.nrow=2}
+![Surus](surus.webp)
+
+![Hanno](hanno.webp)
+
+![Abdul Abbas](abdul-abbas.webp)
+
+![Lin Wang](lin-wang.webp)
+:::
+```
+
+![](images/elephant-rows.png)
+
+More complex figure arrangements (e.g. rows with varying column layouts) are possible. See the [Complex Layouts](#complex-layouts) section below for more details.
+
+#### Jupyter and knitr Figures
+
+Note that figure layout attributes also work for figures produced by knitr or Jupyter Markdown. For example, to show two plots emitted from a Jupyter code cell side-by-side you would do the following:
+
+```` python
+```python layout.ncol=2
+import matplotlib.pyplot as plt
+plt.plot([1,23,2,4])
+plt.show()
+
+plt.plot([8,65,23,90])
+plt.show()
+```
+````
+
+<img src="images/jupyter-figure-layout.png" width="600"/>
+
+To show two plots emitted from a knitr code chunk side-by-side:
+
+```` r
+```{r, layout.ncol=2}
+plot(cars)
+plot(pressure)
+```
+````
+
+<img src="images/knitr-figure-layout.png" width="600"/>
 
 ## Table Panels
 
--   Layout
+You can also use a div with layout attributes to display tables side-by-side. For example:
 
--   Subcaptions
+``` markdown
+::: {layout.ncol=2}
+| Col1 | Col2 | Col3 |
+|------|------|------|
+| A    | B    | C    |
+| E    | F    | G    |
+| A    | G    | G    |
+
+: First Table
+
+| Col1 | Col2 | Col3 |
+|------|------|------|
+| A    | B    | C    |
+| E    | F    | G    |
+| A    | G    | G    |
+
+: Second Table
+:::
+```
+
+<img src="images/table-layout-basic.png" width="600"/>
+
+As with figures, you can also present tables using numbered subcaptions by adding a main caption and `#tbl:` identifiers:
+
+``` markdown
+::: {#tbl:panel layout.ncol=2}
+| Col1 | Col2 | Col3 |
+|------|------|------|
+| A    | B    | C    |
+| E    | F    | G    |
+| A    | G    | G    |
+
+: First Table {#tbl:first}
+
+| Col1 | Col2 | Col3 |
+|------|------|------|
+| A    | B    | C    |
+| E    | F    | G    |
+| A    | G    | G    |
+
+: Second Table {#tbl:second}
+
+Main Caption
+:::
+```
+
+<img src="images/table-layout-subcaption.png" width="600"/>
+
+See the article on [[Cross References]] for additional details on table captions, subcaptions, and numbering.
+
+#### Jupyter and knitr Tables
+
+You can also use layout attributes for tables produced by knitr or Jupyter Markdown. For example, this Rmd code chunk creates side-by-side tables:
+
+```` r
+```{r, layout.ncol=2}
+library(knitr)
+kable(head(cars), caption = "Cars")
+kable(head(pressure), caption = "Pressure")
+```
+````
+
+<img src="images/knitr-table-layout.png" width="600"/>
 
 ## Complex Layouts
 

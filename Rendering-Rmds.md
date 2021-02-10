@@ -43,7 +43,7 @@ In RStudio v1.4 or later, documents that use `format` rather than `output` in th
 You can render from the R console using the **quarto** R package. To install the R package:
 
 ``` r
-remotes::install_github("quarto-dev/quarto-r")
+install.packages("quarto")
 ```
 
 Then, to render a document:

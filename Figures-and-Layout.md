@@ -2,8 +2,6 @@
 
 Quarto includes a number of features aimed at making it easier to work with figures and subfigures, as well as for laying out panels that contain multiple figures, tables, or other content.
 
-## Enhanced Figures
-
 In Pandoc markdown, a figure is created whenever a captioned image appears by-itself in a paragraph. For example:
 
 ``` markdown
@@ -18,7 +16,7 @@ This results in the following treatment for various output types:
 
 Note that for LaTeX / PDF output figures are automatically numbered (you can arrange for figures to be numbered in other formats using [[Cross References]]).
 
-### Linked Figures
+## Linked Figures
 
 When rendering with Quarto, you can enclose a figure within a link and it will still be treated within output as a captioned figure. For example:
 
@@ -26,7 +24,7 @@ When rendering with Quarto, you can enclose a figure within a link and it will s
 [![Elephant](elephant.png)](https://en.wikipedia.org/wiki/Elephant)
 ```
 
-### Figure Alignment
+## Figure Alignment
 
 Figures and their captions are center aligned by default (this is already the case for PDF output in Pandoc, but not for other formats).
 
@@ -36,7 +34,7 @@ Add the `fig.align` attribute to the image to use a different alignment. For exa
 ![Elephant](elephant.png){fig.align="left"}
 ```
 
-### LaTeX Environments
+## LaTeX Environments
 
 There are a number of LaTeX packages that provide custom figure environments. For example, the [mdframed](https://ctan.org/pkg/mdframed?lang=en) package includes an `mdframed` environment used to enclose figures in a special border style. By default, Quarto uses the standard `figure` environment, but you can use the `fig.env` attribute to specify a custom one. For example:
 
@@ -44,7 +42,7 @@ There are a number of LaTeX packages that provide custom figure environments. Fo
 ![Elephant](elephant.png){fig.env="mdframed"}
 ```
 
-### Figure Divs
+## Figure Divs
 
 You can treat any markdown content you want as a figure by enclosing it in Pandoc div block with an identifier prefaced with \#`fig:`. For example, here we create a figure that includes an embedded iframe:
 
@@ -57,9 +55,9 @@ Elephant
 :::
 ```
 
-Note that the caption is included as the last paragraph in the div block.
+Note that the last paragraph in the div block is used as the figure caption.
 
-### Subfigures
+## Subfigures
 
 If you have several figures that appear as a group, you can create a figure div to enclose them. For example:
 
@@ -80,20 +78,20 @@ Again, the last paragraph provides the main caption, and the individual figures 
 
 Note that we also used a `layout.ncol` attribute to specify a two-column layout. The next section delves more into customizing figure layouts.
 
-### Figure Panels
+## Figure Panels
 
 -   Layout
 
 -   Subcaptions
 
-### Table Panels
+## Table Panels
 
 -   Layout
 
 -   Subcaptions
 
-### Complex Layouts
+## Complex Layouts
 
-### Block Layout
+## Block Layout
 
 ### 

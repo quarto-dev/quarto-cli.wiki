@@ -26,9 +26,7 @@ When rendering with Quarto, you can enclose a figure within a link and it will s
 
 ## Figure Alignment
 
-Figures and their captions are center aligned by default (this is already the case for PDF output in Pandoc, but not for other formats).
-
-Add the `fig.align` attribute to the image to use a different alignment. For example:
+Figures and their captions are center aligned by default. Add the `fig.align` attribute to the image to use a different alignment. For example:
 
 ``` markdown
 ![Elephant](elephant.png){fig.align="left"}
@@ -39,7 +37,15 @@ Add the `fig.align` attribute to the image to use a different alignment. For exa
 There are a number of LaTeX packages that provide custom figure environments. For example, the [mdframed](https://ctan.org/pkg/mdframed?lang=en) package includes an `mdframed` environment used to enclose figures in a special border style. By default, Quarto uses the standard `figure` environment, but you can use the `fig.env` attribute to specify a custom one. For example:
 
 ``` markdown
-![Elephant](elephant.png){fig.env="mdframed"}
+---
+title: "Sidenote"
+format:
+  pdf:
+    header-includes: |
+      \usepackage{sidenotes}
+---
+
+![Elephant](elephant.png){fig.env="marginfigure"}
 ```
 
 ## Figure Divs

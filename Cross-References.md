@@ -124,25 +124,73 @@ Note that subfigure reference labels are created automatically based on the main
 
 ## Tables
 
-### Labels and Captions
+To create a cross-referenceable table, add a caption to the table then include a `#tbl:` label in braces at the end of the caption. For example:
 
--   Figures
+``` markdown
+| Col1 | Col2 | Col3 |
+|------|------|------|
+| A    | B    | C    |
+| E    | F    | G    |
+| A    | G    | G    |
 
-    -   Subfigures
+: My Caption {#tbl:letters}
 
--   Tables
+See @tbl:letters.
+```
 
-    -   Subtables
+<img src="images/crossref-table.png" width="216"/>
 
--   Equations
+You may want to create a composition of several sub-tables. To do this, create a div with a main identifier, then apply sub-identifiers within the caption of contained tables. For example:
 
--   Sections
+``` markdown
+::: {#tbl:panel layout.ncol=2}
+| Col1 | Col2 | Col3 |
+|------|------|------|
+| A    | B    | C    |
+| E    | F    | G    |
+| A    | G    | G    |
 
--   Listings
+: First Table {#tbl:first}
 
--   Theorems
+| Col1 | Col2 | Col3 |
+|------|------|------|
+| A    | B    | C    |
+| E    | F    | G    |
+| A    | G    | G    |
 
-### References
+: Second Table {#tbl:second}
+
+Main Caption
+:::
+
+See @tbl:panel for details, especially @tbl:second.
+```
+
+<img src="images/crossref-subtable.png" width="600"/>
+
+### Jupyter and knitr
+
+You can also cross-reference tables created from code executed via knitr or Jupyter. To do this, add a `tbl.cap` attribute and include `#tbl:` labels within the captions of the sub-tables. For example:
+
+```` markdown
+```{r #tbl:tables, tbl.cap="Tables", layout.ncol=2}
+library(knitr)
+kable(head(cars), caption = "Cars {#tbl:cars}")
+kable(head(pressure), caption = "Pressure {#tbl:pressure}")
+```
+````
+
+<img src="images/crossref-subtable-knitr.png" width="600"/>
+
+## Equations
+
+## Sections
+
+## Code Listings
+
+## Theorems
+
+## References
 
 -   Referencing labels
 
@@ -150,7 +198,7 @@ Note that subfigure reference labels are created automatically based on the main
 
 -   Multiple references
 
-### Options
+## Options
 
 -   Chapters
 

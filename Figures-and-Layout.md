@@ -272,7 +272,7 @@ You can also use negative values to create space between elements. For example:
 
 <img src="images/layout-attrib-negative.png" width="600"/>
 
-#### Jupyter and knitr Layout
+## Jupyter and knitr Layout
 
 The `layout` works the same way for figures or tables produced by knitr or Jupyter. For example, here's an Rmd code chunk that produces 3 plots and defines a custom layout for them:
 
@@ -316,6 +316,9 @@ Note that headings are automatically combined with the block that follows them, 
 - Item Y
 - Item Z
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur gravida eu erat et fringilla. Morbi congue augue vel eros ullamcorper, eget convallis tortor sagittis. Fusce sodales viverra mauris a fringilla. Donec feugiat, justo eu blandit placerat, enim dui volutpat turpis, eu dictum lectus urna eu urna. Mauris sed massa ornare, interdum ipsum a, semper massa. 
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur gravida eu erat et fring.
+Morbi congue augue vel eros ullamcorper, eget convallis tortor sagittis. Fusce sodales viverra
+mauris a fringilla. Donec feugiat, justo eu blandit placerat, enim dui volutpat turpis, eu
+dictum lectus urna eu urna. Mauris sed massa ornare, interdum ipsum a, semper massa. 
 :::
 ```

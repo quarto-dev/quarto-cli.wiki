@@ -256,13 +256,13 @@ There are a number of theorem variations supported, each with their own label pr
 | **Label Prefix** | **Printed Name** | **LaTeX Environment** |
 |------------------|------------------|-----------------------|
 | `#thm:`          | Theorem          | theorem               |
-| `#lem`           | Lemma            | lemma                 |
-| `#cor`           | Corollary        | corollary             |
-| `#prp`           | Proposition      | proposition           |
-| `#cnj`           | Conjecture       | conjecture            |
-| `#def`           | Definition       | definition            |
-| `#exm`           | Example          | example               |
-| `#exr`           | Exercise         | exercise              |
+| `#lem:`          | Lemma            | lemma                 |
+| `#cor:`          | Corollary        | corollary             |
+| `#prp:`          | Proposition      | proposition           |
+| `#cnj:`          | Conjecture       | conjecture            |
+| `#def:`          | Definition       | definition            |
+| `#exm:`          | Example          | example               |
+| `#exr:`          | Exercise         | exercise              |
 
 ## References
 

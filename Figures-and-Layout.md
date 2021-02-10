@@ -130,7 +130,7 @@ If you have more than 2 images, you might want to lay them out across multiple r
 
 More complex figure arrangements (e.g. rows with varying column layouts) are possible. See the [Complex Layouts](#complex-layouts) section below for more details.
 
-#### Jupyter and knitr Figures
+## Jupyter and knitr Figures
 
 Note that figure layout attributes also work for figures produced by knitr or Jupyter. For example, to show two plots emitted from a Jupyter code cell side-by-side you would do the following:
 
@@ -212,7 +212,7 @@ Main Caption
 
 See the article on [[Cross References]] for additional details on table captions, subcaptions, and numbering.
 
-#### Jupyter and knitr Tables
+## Jupyter and knitr Tables
 
 You can also use layout attributes for tables produced by knitr or Jupyter. For example, this Rmd code chunk creates side-by-side tables:
 

@@ -283,16 +283,102 @@ You can also group cross references using the following syntax:
 As illustrated in [@fig:elephant; @fig:panther; @fig:rabbit].
 ```
 
-There are a number of options that can be used to further customize the treatment of cross-references. See the section below on [Reference Options](#references-1) for additional details.
+There are a number of options that can be used to further customize the treatment of cross-references. See the section below on [References Options](#references-1) for additional details.
 
 ## Chapter Numbering
 
+You can use the `crossref: chapters` option to indicate that top-level headings (H1) in your document correspond to chapters, and that cross-references should be sub-numbered based by chapter. For example:
+
+``` markdown
+---
+title: "My Document"
+author: "Jane Doe"
+crossref:
+  chapters: true
+---
+
+# Introduction
+
+![Elephant](elephant.png){#fig:elephant}
+
+See @fig:elephant for an illustration.
+```
+
+<img src="images/crossref-chapters.png" width="600"/>
+
 ## Lists
+
+For LaTeX / PDF output, you can use the raw LaTeX commands `\listoffigures`, `\listoftables` and `\listoflistings`, which produce document-wide listings of all figures, tables, etc. You can use the `lof-title`, `lot-title`, and `lol-title` crossref options to customize the title of the listing.
+
+For example:
+
+``` markdown
+---
+title: "My Document"
+crossref:
+  lof-title: "List of Figures"
+format: pdf
+---
+
+\listoffigures
+```
+
+Note that the default titles for the lists use the form displayed above (i.e. "List of...\<Type\>").
 
 ## Options
 
-### Captions
+There are a wide variety of options available for customizing caption labels and reference text and numbering. These options are all specified within the `crossref` key of document metadata.
+
+### Titles
+
+You can specify the title prefix used for captions using `*-title` options. You can also specify the delimiter used between the prefix and the caption using the `title-delim` option. For example:
+
+``` yaml
+---
+title: "My Document"
+crossref:
+  fig-title: Fig     # (default is "Figure")
+  tbl-title: Tbl     # (default is "Table")
+  title-delim: —     # (default is ":")
+---
+```
 
 ### References
 
+You can specify the prefix used for inline reference type using `*-prefix` options. You can also specify whether references should be hyper-linked using the `ref-hyperlink` option. For example:
+
+``` yaml
+---
+title: "My Document"
+crossref:
+  fig-prefix: figure   # (default is "fig.")
+  tbl-prefix: table    # (default is "tbl.")
+  ref-hyperlink: false # (default is true)
+---
+```
+
 ### Numbering
+
+There are a variety of numbering schemes available for cross-references, including:
+
+-   `arabic` (1, 2, 3)
+
+-   `roman` (I, II, III, IV)
+
+-   `roman i` (i, ii, iii, iv)
+
+-   `alpha x` (start from letter 'x')
+
+-   `[α, β, γ, δ, ε]` (fully custom list)
+
+You can specify the number scheme for a given type using the `*-labels` options. You can specify the number scheme for sub-references (e.g. subfigures) using the `subref-labels` option. For example:
+
+``` yaml
+---
+title: "My Document"
+crossref:
+  fig-labels: alpha a    # (default is arabic)
+  tbl-labels: alpha a    # (default is arabic)
+  subref-labels: roman i # (default is alpha a)
+---
+```

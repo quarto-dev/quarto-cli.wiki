@@ -116,13 +116,13 @@ If you have more than 2 images, you might want to lay them out across multiple r
 
 ``` markdown
 ::: {layout.nrow=2}
-![Surus](surus.webp)
+![Surus](surus.png)
 
-![Hanno](hanno.webp)
+![Hanno](hanno.png)
 
-![Abdul Abbas](abdul-abbas.webp)
+![Abdul Abbas](abdul-abbas.png)
 
-![Lin Wang](lin-wang.webp)
+![Lin Wang](lin-wang.png)
 :::
 ```
 
@@ -132,7 +132,7 @@ More complex figure arrangements (e.g. rows with varying column layouts) are pos
 
 #### Jupyter and knitr Figures
 
-Note that figure layout attributes also work for figures produced by knitr or Jupyter Markdown. For example, to show two plots emitted from a Jupyter code cell side-by-side you would do the following:
+Note that figure layout attributes also work for figures produced by knitr or Jupyter. For example, to show two plots emitted from a Jupyter code cell side-by-side you would do the following:
 
 ```` python
 ```python layout.ncol=2
@@ -214,7 +214,7 @@ See the article on [[Cross References]] for additional details on table captions
 
 #### Jupyter and knitr Tables
 
-You can also use layout attributes for tables produced by knitr or Jupyter Markdown. For example, this Rmd code chunk creates side-by-side tables:
+You can also use layout attributes for tables produced by knitr or Jupyter. For example, this Rmd code chunk creates side-by-side tables:
 
 ```` r
 ```{r, layout.ncol=2}
@@ -228,6 +228,94 @@ kable(head(pressure), caption = "Pressure")
 
 ## Complex Layouts
 
+The examples above used the `layout.ncol` or `layout.nrow` attributes to create straightforward layouts where all columns are of equal sizes. The `layout` attribute enables the creation of much more complex layouts.
+
+For example, this defines a layout with two equally sized figures in the first row, then another image that spans the entire second row:
+
+``` markdown
+::: {layout="[[1,1], [1]]"}
+![Surus](surus.png)
+
+![Hanno](hanno.png)
+
+![Lin Wang](lin-wang.png)
+:::
+```
+
+<img src="images/layout-attrib.png" width="600"/>
+
+The `layout` attribute is a 2-dimensional array where the first dimension defines rows and the second columns. In this case `"layout="[[1,1], [1]]"` translates to: create two rows, the first of which has two columns of equal size and the second of which has a single column.
+
+Note that the numbers in a row are arbitrary and don't need to add up to a particular total. You can therefore use whatever scheme is most natural. For example, here we define columns that occupy varying percentage widths of the row:
+
+``` markdown
+::: {layout="[[70,30], [100]]"}
+![Surus](surus.png)
+
+![Hanno](hanno.png)
+
+![Lin Wang](lin-wang.png)
+:::
+```
+
+You can also use negative values to create space between elements. For example:
+
+``` markdown
+::: {layout="[[40,-20,40], [100]]"}
+![Surus](surus.png)
+
+![Hanno](hanno.png)
+
+![Lin Wang](lin-wang.png)
+:::
+```
+
+<img src="images/layout-attrib-negative.png" width="600"/>
+
+#### Jupyter and knitr Layout
+
+The `layout` works the same way for figures or tables produced by knitr or Jupyter. For example, here's an Rmd code chunk that produces 3 plots and defines a custom layout for them:
+
+```` r
+```{r, layout=list(c(45,-10, 45), c(100))}
+plot(cars)
+plot(pressure)
+plot(mtcars)
+```
+````
+
+<img src="images/knitr-layout-complex.png" width="600"/>
+
+Note that for Rmd code chunks, you use a list of numeric vectors (each of which represents a row). For Jupyter Markdown however you use the same array of arrays syntax (e.g `layout="[[40,-20,40], [100]]"`) as is used for plain markdown.
+
 ## Block Layout
 
-### 
+While the examples above illustrate laying out figures and tables, it's important to note that layout attributes can be used to layout any sort of block content. For example, here we layout 2 lists side-by-side:
+
+``` markdown
+::: {layout.ncol=2}
+### List One
+
+- Item A
+- Item B
+- Item C
+
+### List Two
+
+- Item X
+- Item Y
+- Item Z
+:::
+```
+
+Note that headings are automatically combined with the block that follows them, so this markdown has a total of 2 columns to lay out. Here's an example of a paragraph next to a bullet list (without headings):
+
+``` markdown
+::: {layout.ncol=2}
+- Item X
+- Item Y
+- Item Z
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur gravida eu erat et fringilla. Morbi congue augue vel eros ullamcorper, eget convallis tortor sagittis. Fusce sodales viverra mauris a fringilla. Donec feugiat, justo eu blandit placerat, enim dui volutpat turpis, eu dictum lectus urna eu urna. Mauris sed massa ornare, interdum ipsum a, semper massa. 
+:::
+```

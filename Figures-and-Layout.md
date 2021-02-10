@@ -74,7 +74,7 @@ Famous Elephants
 
 Again, the last paragraph provides the main caption, and the individual figures carry the sub-captions. Here is what this looks like when rendered as HTML:
 
-![](images/elephant-subfigures.png)
+<img src="images/elephant-subfigures.png" width="600"/>
 
 Note that we also used a `layout.ncol` attribute to specify a two-column layout. The next section delves more into customizing figure layouts.
 

@@ -12,9 +12,9 @@ In Pandoc markdown, a figure is created whenever a captioned image appears by-it
 
 This results in the following treatment for various output types:
 
-| HTML                        | PDF                        | Word                                            |
-|-----------------------------|----------------------------|-------------------------------------------------|
-| ![](images/html-figure.png) | ![](images/pdf-figure.png) | <img src="images/word-figure.png" width="203"/> |
+| HTML                                            | PDF                                            | Word                                            |
+|-------------------------------------------------|------------------------------------------------|-------------------------------------------------|
+| <img src="images/html-figure.png" width="200"/> | <img src="images/pdf-figure.png" width="200"/> | <img src="images/word-figure.png" width="200"/> |
 
 Note that for LaTeX / PDF output figures are automatically numbered (you can arrange for figures to be numbered in other formats using [[Cross References]]).
 

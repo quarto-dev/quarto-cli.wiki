@@ -1,9 +1,9 @@
 
 
-### Quarto Basics
+### Getting Started
 
 - [Introduction](https://github.com/quarto-dev/quarto-cli/wiki)
-- [[Using Quarto]]
+- [[Basic Usage]]
 - [[HTML Output]]
 
 ### Additional Topics

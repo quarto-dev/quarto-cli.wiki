@@ -11,7 +11,7 @@ In addition to the core capabilities of Pandoc, Quarto includes:
 3.  Flexible ways to specify rendering options, including project-wide options and per-format options.
 4.  Cross references for figures, tables, equations, sections, listings, proofs, and more.
 5.  Sophisticated layout for panels of figures, tables, and other content.
-6.  HTML output based on Bootstrap 4 (including support for Bootswatch themes).
+6.  HTML output based on [Bootstrap](https://getbootstrap.com/) (including support for [Bootswatch](https://bootswatch.com/) themes).
 7.  Automatic installation of required LaTeX packages when rendering PDF output.
 
 The overall design of Quarto is influenced heavily by [R Markdown](https://rmarkdown.rstudio.com/), however unlike R Markdown the architecture is language agnostic. In it's current iteration, Quarto can render plain markdown, Rmd documents, and Jupyter notebooks.

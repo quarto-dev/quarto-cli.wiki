@@ -15,7 +15,7 @@ format:
     theme: pandoc
 ```
 
-You can then customize the appearance of the document using the [[Theme Options]] described below.
+You can then customize the appearance of the document using the [Theme Options](#theme-options) described below.
 
 ## Theme Options
 

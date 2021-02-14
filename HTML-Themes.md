@@ -4,6 +4,32 @@ There are a wide variety of themes available for customizing the appearance of Q
 
 ## Bootstrap Themes
 
+The default theme for Quarto HTML output is based on the [Bootstrap](https://getbootstrap.com/) CSS framework. Bootstrap includes an attractive set of core typographic elements, as well as responsive layout for mobile devices.
+
+### Bootswatch
+
+The [Bootswatch](https://bootswatch.com/) project provides a set of over 20 custom Bootstrap themes, all of which are built-in to Quarto. To use a Bootswatch theme, just add a `theme` option with it's name. For example:
+
+``` yaml
+title: "My Document"
+format:
+  html:
+    theme: cosmo
+```
+
+You can see a list of all available Bootstrap themes on the [Bootswatch website](https://bootswatch.com/).
+
+### Custom
+
+Bootstrap themes are just CSS files that replace the default Bootstrap stylesheet. You can [create your own](https://bootstrap.build/) theme or procure a [third-party](https://themes.getbootstrap.com/) theme and use it with Quarto. To use custom themes, just provide the theme's CSS file as the `theme` option. For example:
+
+``` yaml
+title: "My Document"
+format:
+  html:
+    theme: mytheme.min.css
+```
+
 ## Pandoc Theme
 
 Pandoc comes with it's own default HTML theme. You can use this theme by specifying `theme: pandoc` in your document options. For example:
@@ -40,6 +66,7 @@ For example. here we set the maximum width to 800px and specify that we want a b
 title: "My Document"
 format:
   html: 
+    theme: cosmo
     max-width: 800px
     linestretch: 1.7
 ```
@@ -69,5 +96,3 @@ format:
     theme: null
     css: styles.css
 ```
-
-## 

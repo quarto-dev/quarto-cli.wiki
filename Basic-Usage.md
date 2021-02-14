@@ -110,6 +110,6 @@ If you are a Python or Julia user, read the article on [[Jupyter Markdown]] to l
 
 If you are an R user, read the [[Rendering Rmds]] article to learn how to render Rmd documents with Quarto.
 
-If you are creating web content with Quarto, see the article on [[HTML Output]] to learn how to customize the appearance of your documents.
+If you are creating web content with Quarto, see the article on [[HTML Themes]] to learn how to customize the appearance of your documents.
 
 To learn about advanced features of Quarto see the articles on [[Cross References]], [[Figures and Layout]], & [[PDFs and LaTeX]].

@@ -4,7 +4,7 @@
 
 - [Introduction](https://github.com/quarto-dev/quarto-cli/wiki)
 - [[Basic Usage]]
-- [[HTML Output]]
+- [[HTML Themes]]
 
 ### Learning More
 

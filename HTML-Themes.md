@@ -4,7 +4,7 @@ There are a wide variety of themes available for customizing the appearance of Q
 
 ## Bootstrap Themes
 
-The default theme for Quarto HTML output is based on the [Bootstrap](https://getbootstrap.com/) CSS framework. Bootstrap includes an attractive set of core typographic elements, as well as responsive layout for mobile devices.
+The default theme for HTML output is based on the [Bootstrap](https://getbootstrap.com/) CSS framework. Bootstrap includes an attractive set of core typographic elements, as well as responsive layout for mobile devices.
 
 ### Bootswatch
 

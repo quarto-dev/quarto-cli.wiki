@@ -76,9 +76,8 @@ toc: true
 toc-depth: 2
 format:
   html:
-    fontsize: 14
-    margin-left: 100px
-    margin-right: 100px
+    max-width: 800px
+    fontsize: 18px
     html-math-method: katex
   pdf:
     documentclass: report

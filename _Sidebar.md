@@ -6,7 +6,7 @@
 - [[Basic Usage]]
 - [[HTML Output]]
 
-### Additional Topics
+### Learning More
 
 - [[Figures and Layout]]
 - [[Cross References]]

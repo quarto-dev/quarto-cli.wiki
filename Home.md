@@ -39,18 +39,21 @@ $ ./configure-macos.sh
 
 ## Getting Started
 
-See [[Basic Usage]] to learn the core mechanics of rendering markdown from the command line as well as how to specify different document formats.
+See [[Basic Usage]] to learn the core mechanics of rendering markdown from the command line as well as how to specify different document formats. 
 
 If you are a Python or Julia user, read the article on [[Jupyter Markdown]] to learn how to use Quarto with Jupyter.
 
 If you are an R user, read the [[Rendering Rmds]] article to learn how to render Rmd documents with Quarto.
 
-Advanced features of Quarto are covered in these articles:
+If you are creating web content with Quarto, see the article on [[HTML Output]] to learn how to customize the appearance of your documents.
 
--   [[Quarto Projects]] covers how to share YAML metadata options across documents and render all of the documents in directory with a single command.
+Advanced features of Quarto are covered in these articles:
 
 -   [[Cross References]] describes how to create numbered references to figures, tables, equations, sections, listings, etc.
 
 -   [[Figures and Layout]] documents Quarto's layout primitives for creating figure panels, side-by-side tables, etc.
 
 -   [[PDFs and LaTeX]] explains automatic TeX package installation as well as how to install and use [TinyTeX](https://yihui.org/tinytex/).
+
+-   [[Quarto Projects]] covers how to share YAML metadata options across documents and render all of the documents in directory with a single command.
+

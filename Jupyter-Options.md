@@ -12,7 +12,7 @@ This article describes how to specify options that control a wide variety of ren
 
 Most options can be specified at the document level or the cell level.
 
-## Cell Output 
+## Cell Output
 
 There are a number of tags available that control the display of cells in rendered documents:
 

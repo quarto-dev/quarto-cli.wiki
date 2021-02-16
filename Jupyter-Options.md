@@ -230,7 +230,13 @@ ratio = 0.1
 ```
 ````
 
-To render using different parameters, create a YAML file that defines the parameter values you want to render with, then call `quarto render` with the `--execute-params` flag:
+To render using different parameters you can pass them on the command line using the `-P` flag:
+
+``` bash
+$ quarto render notebook.md -P alpha:0.2 -P ratio:0.3
+```
+
+Alternatively you can create a YAML file that defines the parameter values you want to render with, then call `quarto render` with the `--execute-params` flag:
 
 ``` bash
 $ quarto render notebook.md --execute-params params.yml

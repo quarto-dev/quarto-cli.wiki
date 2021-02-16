@@ -52,14 +52,14 @@ For HTML output, Quarto enables you to specify that code is included in the docu
 
 <img src="images/code-fold-jupyter.png" width="501"/>
 
-To specify that all cells within a document should use code folding, use the `fold-code` option:
+To specify that all cells within a document should use code folding, use the `code-fold` option:
 
 ``` yaml
 ---
 title: "My Document"
 format:
   html:
-    fold-code: true
+    code-fold: true
 jupyter: python3
 ---
 ```
@@ -76,10 +76,43 @@ df
 ```
 ````
 
-Pass a string for `fold` to use a custom caption for the `<details>` tag:
+Use the `code-summary` option to provide a custom caption for the `<details>` tag:
+
+``` yaml
+---
+title: "My Document"
+format:
+  html:
+    code-fold: true
+    code-summary: "Show the code"
+jupyter: python3
+---
+```
+
+You can provide summary text per-cell with the `summary` attribute:
 
 ```` python
-```python fold="View the code" 
+```python summary="Show the code" 
+1 + 1
+```
+````
+
+If you want all foldable code regions to be shown by default, use `code-fold: show`. For example:
+
+``` yaml
+---
+title: "My Document"
+format:
+  html:
+    code-fold: show
+jupyter: python3
+---
+```
+
+This can also be specified on a per-cell basis:
+
+```` python
+```python fold="show" 
 1 + 1
 ```
 ````

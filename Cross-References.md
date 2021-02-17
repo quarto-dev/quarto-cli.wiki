@@ -381,9 +381,22 @@ There are a variety of numbering schemes available for cross-references, includi
 
 -   `alpha x` (start from letter 'x')
 
+-   `alpha X` (start from letter 'X')
+
 -   `[α, β, γ, δ, ε]` (fully custom list)
 
-You can specify the number scheme for a given type using the `*-labels` options. You can specify the number scheme for sub-references (e.g. subfigures) using the `subref-labels` option. For example:
+You can specify the number scheme used for all types (other than sub-references) using the `labels` option. For sub-references (e.g. subfigures), you can specify the number scheme using the `subref-labels` option. For example:
+
+``` yaml
+---
+title: "My Document"
+crossref:
+  labels: alpha a        # (default is arabic)
+  subref-labels: roman i # (default is alpha a)
+---
+``` 
+
+If you would like, you can specify the number scheme for a specific type using the `*-labels` options. For example:
 
 ``` yaml
 ---
@@ -394,3 +407,4 @@ crossref:
   subref-labels: roman i # (default is alpha a)
 ---
 ```
+If both `labels` and a type specific label option is provided, the type specific option will override the `labels` option.

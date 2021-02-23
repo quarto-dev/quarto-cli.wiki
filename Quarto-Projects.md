@@ -24,7 +24,7 @@ $ quarto create-project myproject
 
 ## Shared Metadata
 
-When you create a project, a `_quarto` sub-directory is created to hold shared project metadata (and eventually other things like [[Quarto Extensions]] used by the project). Here is an example of what the `_quarto/metadata.yml` file might look like:
+When you create a project, a `_quarto.yml` config file is created. Here is an example of what the `_quarto.yml` file might look like:
 
 ``` yaml
 project:
@@ -43,14 +43,6 @@ bibliography: references.bib
 ```
 
 Any document rendered within the project directory will automatically inherit the metadata defined at the project level.
-
-Note that if it's more convenient you can provide multiple YAML metadata files in the `_quarto` directory and they will be merged together (this can be helpful for re-using groups of options across projects). For example, you could add a YAML file that defines a set of commonly used LaTeX compilation options
-
-``` bash
-_quarto/
-  metadata.yml
-  latex.yml
-```
 
 ## Rendering Projects
 

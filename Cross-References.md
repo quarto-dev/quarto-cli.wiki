@@ -2,6 +2,15 @@
 
 ## Overview
 
+To enable support for cross-references, specify `crossref: true` in document metadata. For example:
+
+``` yaml
+---
+title: "My Document"
+crossref: true
+---
+```
+
 Cross-references make it easier for readers to navigate your document by providing numbered references and hyperlinks to various entities like figures and tables. Every cross-referenceable entity requires a label (unique identifier) and caption (description). For example, this is a cross-referenceable figure:
 
 ``` markdown
@@ -21,15 +30,6 @@ Here is what this would look like rendered to HTML:
 Quarto enables you to create cross-references to figures, tables, equations, sections, code listings, theorems, proofs, and more. Cross references can also be applied to dynamic output from knitr and Jupyter. The inline reference text ("fig. 1" in the above example) can also be customized (e.g. "figure 1" rather than the abbreviation).
 
 Quarto's syntax for cross-references is based on [pandoc-crossref](https://github.com/lierdakil/pandoc-crossref) (which is in turn based on this discussion: <https://github.com/jgm/pandoc/issues/813>). In addition, Quarto includes support for referencing raw HTML and LaTeX figures and tables, as well as referencing theorems and proofs.
-
-Note that cross-references are processed by default for all Quarto documents. To disable cross-references, specify `crossref: false` in document metadata. For example:
-
-``` yaml
----
-title: "My Document"
-crossref: false
----
-```
 
 ## Figures
 
@@ -394,7 +394,7 @@ crossref:
   labels: alpha a        # (default is arabic)
   subref-labels: roman i # (default is alpha a)
 ---
-``` 
+```
 
 If you would like, you can specify the number scheme for a specific type using the `*-labels` options. For example:
 
@@ -407,4 +407,5 @@ crossref:
   subref-labels: roman i # (default is alpha a)
 ---
 ```
+
 If both `labels` and a type specific label option is provided, the type specific option will override the `labels` option.

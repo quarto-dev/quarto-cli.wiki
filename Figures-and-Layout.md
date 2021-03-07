@@ -272,6 +272,22 @@ You can also use negative values to create space between elements. For example:
 
 <img src="images/layout-attrib-negative.png" width="600"/>
 
+#### Vertical Alignment
+
+If you have a layout with a row of images of differing heights, you can control their vertical alignment using the `layout.valign` attribute. A simple example:
+
+``` markdown
+::: {layout="[25,-2,10]" layout.valign="bottom"}
+![Surus](surus.png)
+
+![Lin Wang](lin-wang.png)
+:::
+```
+
+<img src="images/valign.png" width="600"/>
+
+Note that vertical alignment isn't limited to images, you can also vertically align any other elements that are included in a panel.
+
 ## Jupyter and knitr Layout
 
 The `layout` works the same way for figures or tables produced by knitr or Jupyter. For example, here's an Rmd code chunk that produces 3 plots and defines a custom layout for them:
